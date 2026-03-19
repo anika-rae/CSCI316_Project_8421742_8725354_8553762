@@ -1,4 +1,4 @@
-Machine Learning Project
+## Machine Learning Project
 
 Predicting expensive higher education programs in Dubai using PySpark and Logistic Regression with Bagging Ensemble.
 
