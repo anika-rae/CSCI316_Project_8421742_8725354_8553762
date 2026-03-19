@@ -1,0 +1,4 @@
+pyspark==3.5.0
+jupyter==1.0.0
+jupyterlab==4.0.9
+ipykernel==6.28.0

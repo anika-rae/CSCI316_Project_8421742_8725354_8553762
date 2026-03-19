@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  pyspark-ml:
+    build: .
+    container_name: csci316-pyspark
+    ports:
+      - "8888:8888"  # Jupyter Lab
+      - "4040:4040"  # Spark UI
+    volumes:
+      - .:/app
+    working_dir: /app
+    environment:
+      - PYSPARK_PYTHON=/usr/local/bin/python3
+      - PYSPARK_DRIVER_PYTHON=jupyter
+      - PYSPARK_DRIVER_PYTHON_OPTS=lab --ip=0.0.0.0 --no-browser --allow-root
+    command: jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root --NotebookApp.token='' --NotebookApp.password=''
+    networks:
+      - spark-network
+
+networks:
+  spark-network:
+    driver: bridge

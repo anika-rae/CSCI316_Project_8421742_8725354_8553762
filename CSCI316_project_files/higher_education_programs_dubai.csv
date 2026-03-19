@@ -1,0 +1,868 @@
+accreditedbyprofessionalbody,degreeid,degree_en,orderby_en,orderby_ar,specilizationid,specilization_en,sp_orderby_en,sp_orderby_ar,educationcenterid,fullprogramen,,lengthofprogramnoofyears,languageofinstruction,programmetypeid,program_home,noofinstallment,totalcostfullprogramme,minfee,maxfee
+Royal Institute of British Architects (RIBA),2,Bachelor's,7,7,1,Architecture and Construction,1,9,768,Bachelor of Arts (Honours) in Architecture,,4,English,2,,null,342000,118500,342000
+The Chartered Institution of Building Services Engineers (CIBSE);The Energy Institute (EI),2,Bachelor's,7,7,1,Architecture and Construction,1,9,768,Bachelor of Engineering (Honours) in Architectural Engineering,,4,English,1,,null,316400,118500,342000
+,2,Bachelor's,7,7,2,Business,2,10,768,Bachelor (Honours) of Business Administration,,4,English,1,,null,286000,118500,342000
+,2,Bachelor's,7,7,2,Business,2,10,768,Bachelor of Arts (Honours) in Combined Studies,,3,English,1,,null,189000,118500,342000
+,2,Bachelor's,7,7,2,Business,2,10,768,Bachelor of Arts in Management,,3,English,1,,null,158000,118500,342000
+,2,Bachelor's,7,7,2,Business,2,10,768,Bachelor of Science (Honours) in Combined Studies,,3,English,1,,null,189000,118500,342000
+Institution of Mechanical Engineers (IMEchE),2,Bachelor's,7,7,4,Engineering,4,8,768,Bachelor of Engineering (Honours) in Automotive Engineering,,4,English,2,,null,316400,118500,342000
+Institute of Chemical Engineers (IChemE),2,Bachelor's,7,7,4,Engineering,4,8,768,Bachelor of Engineering (Honours) in Chemical Engineering,,4,English,1,,null,316400,118500,342000
+"Joint Board of Moderators (covering The Institution of Civil Engineers, the Institution of Structural Engineers, the Chartered Institution of Highways and Transportation, and the Institute of Highway Engineers)",2,Bachelor's,7,7,4,Engineering,4,8,768,Bachelor of Engineering (Honours) in Civil Engineering,,4,English,1,,null,316400,118500,342000
+Institution of Engineering & Technology (IET),2,Bachelor's,7,7,4,Engineering,4,8,768,Bachelor of Engineering (Honours) in Electrical and Electronic Engineering,,4,English,1,,null,316400,118500,342000
+Institution of Mechanical Engineers (IMEchE),2,Bachelor's,7,7,4,Engineering,4,8,768,Bachelor of Engineering (Honours) in Mechanical Engineering,,4,English,1,,null,316400,118500,342000
+Institution of Mechanical Engineers (IMechE) and Energy Institute (EI) ,2,Bachelor's,7,7,4,Engineering,4,8,768,Bachelor of Engineering (Honours) in Mechanical Engineering and Energy Engineering     ,,4,,1,Bachelor of Engineering (Honours) in Mechanical Engineering and Energy Engineering     ,null,316400,118500,342000
+Institute of Engineering and Technology (IET),2,Bachelor's,7,7,4,Engineering,4,8,768,"Bachelor of Engineering (Honours) in Robotics, Autonomous and Interactive Systems  ",,4,,1,"Bachelor of Engineering (Honours) in Robotics, Autonomous and Interactive Systems  ",null,316400,118500,342000
+The British Psychological Society (BPS),2,Bachelor's,7,7,7,Humanities,7,5,768,Bachelor of Science (Honours) in Psychology ,,4,English,1,BSc Psy,null,316400,118500,342000
+The British Psychological Society (BPS),2,Bachelor's,7,7,7,Humanities,7,5,768,Bachelor of Science (Honours) in Psychology with Management,,4,English,1,,null,316400,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours)  in Data Sciences                   ,,4,,2,,null,316400,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Computer Science ,,4,English,1,,null,316400,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Computer Science (Artificial Intelligence) ,,4,English,1,Bachelor of Science in Computer Science (Artificial Intelligence),null,316400,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Computer Science (Computer Games Programming),,4,English,1,,null,316400,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Computer Science (Cyber Security),,4,,2,,null,304180,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Computer Science (Data Science) ,,4,,1,,null,316400,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Computer Science (Software Engineering),,4,English,1,,null,316400,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Computer Systems,,4,English,1,,null,316400,118500,342000
+British Computer Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Computer Systems (Computer Games Programming),,4,English,1,,null,316400,118500,342000
+Royal Statistical Society,2,Bachelor's,7,7,8,Information Technology,8,12,768,Bachelor of Science (Honours) in Statistical Data Science,,4,,2,,null,304180,118500,342000
+,2,Bachelor's,7,7,10,Media and Design,10,1,768,Bachelor of Arts (Honours) in Communication Design,,4,,2,,null,316400,118500,342000
+,2,Bachelor's,7,7,10,Media and Design,10,1,768,Bachelor of Arts (Honours) in Fashion Branding and Promotion,,4,,2,,null,316400,118500,342000
+,2,Bachelor's,7,7,10,Media and Design,10,1,768,Bachelor of Arts (Honours) in Interior Design,,4,English,1,,null,316400,118500,342000
+,13,Certificate,13,13,4,Engineering,4,8,768,Certificate of Higher Education in Engineering,,1,,2,,null,79100,79100,79100
+,4,Doctorate,9,9,2,Business,2,10,768,Doctor of Philosophy,,4,English,1,PhD,null,398000,252600,398000
+,4,Doctorate,9,9,4,Engineering,4,8,768,Doctor of Engineering in Construction,,4,,1,Doctor of Engineering in Construction  ,null,252600,252600,398000
+,4,Doctorate,9,9,4,Engineering,4,8,768,Doctor of Engineering in Energy       ,,4,,1,Doctor of Engineering in Energy       ,null,252600,252600,398000
+,5,Foundation,1,1,5,Foundation,5,11,768,Foundation: Degree Entry Programme in Design Studies,,1,English,2,,null,53600,44100,53600
+,5,Foundation,1,1,5,Foundation,5,11,768,Foundation: Degree Entry Programme in Engineering,,1,English,2,,null,53600,44100,53600
+,5,Foundation,1,1,5,Foundation,5,11,768,Foundation: Degree Entry Programme in Management,,1,English,2,,null,53600,44100,53600
+"Joint Board of Moderators (covering The Institution of Civil Engineers, the Institution of Structural Engineers, the Chartered Institution of Highways and Transportation, and the Institute of Highway Engineers)",7,Master's,8,8,1,Architecture and Construction,1,9,768,Master of Science in Civil Engineering and Construction Management,,1,English,1,,null,103350,54000,286000
+The Royal Institution of Chartered Surveyors,7,Master's,8,8,1,Architecture and Construction,1,9,768,Master of Science in Construction Project Management,,1,English,1,,null,95700,54000,286000
+The Royal Institution of Chartered Surveyors,7,Master's,8,8,1,Architecture and Construction,1,9,768,Master of Science in Facilities Management,,1,English,2,,null,95700,54000,286000
+Association of Chartered Certified Accountants (ACCA)  Association of International Accountants (AIA) Chartered Institute of Management Accountants (CIMA)  Institute of Chartered Accountants in England & Wales (ICAEW)  Institute of Chartered Accounta,7,Master's,8,8,2,Business,2,10,768,Master of Arts (Honours) in Accountancy and Finance ,,4,English,1,,null,286000,54000,286000
+,7,Master's,8,8,2,Business,2,10,768,Master of Arts (Honours) in International Business Management,,4,English,1,,null,286000,54000,286000
+Cerified Institute ,7,Master's,8,8,2,Business,2,10,768,Master of Arts (Honours) in Marketing,,4,,2,,null,286000,54000,286000
+ Royal Institution of Chartered Surveyors (RICS),7,Master's,8,8,2,Business,2,10,768,Master of Arts (Honours) in Real Estate Management and Finance,,4,,2,,null,286000,54000,286000
+,7,Master's,8,8,2,Business,2,10,768,Master of Business Administration,,1,English,1,,null,114900,54000,286000
+,7,Master's,8,8,2,Business,2,10,768,Master of Science in Business Analytics and Consultancy,,1,,2,,null,95700,54000,286000
+International Coach Federation (ICF) as Continuing Coach Education (CCE) Association of Business Psychology (ABP),7,Master's,8,8,2,Business,2,10,768,Master of Science in Business Psychology with Coaching,,1,English,2,,null,107450,54000,286000
+The Royal Institution of Chartered Surveyors,7,Master's,8,8,2,Business,2,10,768,Master of Science in Commercial Management and Quantity Surveying,,1,English,1,,null,95700,54000,286000
+,7,Master's,8,8,2,Business,2,10,768,Master of Science in Finance and Management,,1,English,1,,null,95700,54000,286000
+"AIA Association of International Accountants, ACCA, CIMA ",7,Master's,8,8,2,Business,2,10,768,Master of Science in International Accounting and Finance,,1,English,1,,null,95700,54000,286000
+,7,Master's,8,8,2,Business,2,10,768,Master of Science in International Business Management with Finance,,1,English,1,,null,95700,54000,286000
+,7,Master's,8,8,2,Business,2,10,768,Master of Science in International Business Management with Human Resource Management,,1,English,1,,null,95700,54000,286000
+Tracie.Scott@hw.ac.uk,7,Master's,8,8,2,Business,2,10,768,Master of Science in International Business Management with Marketing,,1,English,1,,null,95700,54000,286000
+The Royal Institution of Chartered Surveyors,7,Master's,8,8,2,Business,2,10,768,Master of Science in Real Estate Management and Development,,1,English,1,,null,95700,54000,286000
+Energy Institute (EI),7,Master's,8,8,4,Engineering,4,8,768,Master of Science in Energy,,1,English,1,,null,103350,54000,286000
+,7,Master's,8,8,4,Engineering,4,8,768,Master of Science in Global Sustainability Engineering,,1,,2,,null,103350,54000,286000
+,7,Master's,8,8,4,Engineering,4,8,768,Master of Science in Petroleum Engineering,,1,English,1,Master of Science in Petroleum Engineering,null,165850,54000,286000
+Energy Institute (EI),7,Master's,8,8,4,Engineering,4,8,768,Master of Science in Renewable Energy Engineering,,1,English,1,,null,103350,54000,286000
+British Computer Society,7,Master's,8,8,4,Engineering,4,8,768,Master of Science in Software Engineering,,1,English,1,,null,103350,54000,286000
+International Coach Federation (ICF) as Continuing Coach Education (CCE) Association of Business Psychology (ABP),7,Master's,8,8,7,Humanities,7,5,768,Master of Science in Business Psychology,,1,English,1,,null,107450,54000,286000
+"BCS, Chartered Institute of IT",7,Master's,8,8,8,Information Technology,8,12,768,Master of Science in Artificial Intelligence,,1,English,1,,null,103350,54000,286000
+British Computer Society,7,Master's,8,8,8,Information Technology,8,12,768,Master of Science in Data Science,,1,English,1,Master of Science in Data Science,null,103350,54000,286000
+British Computer Society (BCS),7,Master's,8,8,8,Information Technology,8,12,768,Master of Science in Information Technology (Business),,1,English,1,,null,103350,54000,286000
+British Computer Society,7,Master's,8,8,8,Information Technology,8,12,768,Master of Science in Information Technology (Software Systems),,1,English,1,Master of Science in Information Technology (Software Systems),null,103350,54000,286000
+British Computer Society (BCS),7,Master's,8,8,8,Information Technology,8,12,768,Master of Science in Network Security,,1,English,1,MSc  Netrork Sec,null,103350,54000,286000
+Institute of Engineering and Technology,7,Master's,8,8,8,Information Technology,8,12,768,Master of Science in Robotics,,1,,1,,null,103350,54000,286000
+,7,Master's,8,8,10,Media and Design,10,1,768,Master of Arts in Interior Architecture and Design,,1,English,1,,null,95700,54000,286000
+,7,Master's,8,8,10,Media and Design,10,1,768,Master of Science in Design Management,,1,,2,,null,95700,54000,286000
+Chartered Institute of Marketing,7,Master's,8,8,10,Media and Design,10,1,768,Master of Science in Digital Marketing,,1,,2,,null,95700,54000,286000
+,8,Postgraduate Certificate,2,2,2,Business,2,10,768,Post-graduate Certificate in Business Research Methods,,1,English,1,Postgraduate Certificate in Business Research Methods,null,22000,22000,22000
+"AMBA, EQUIS, AACSB",7,Master's,8,8,2,Business,2,10,769,Master of Business Administration,,2,English,1,,null,113874,78000,113874
+"TEQSA, Australia",2,Bachelor's,7,7,2,Business,2,10,770,Bachelor of Business Administration,,4,English,1,,null,436520,240345,436520
+"Tertiary Education Quality and Standards Agency (TEQSA), Australia ",2,Bachelor's,7,7,8,Information Technology,8,12,770,Bachelor of Data Science,,3,,1,Bachelor Of Data Science,null,296400,240345,436520
+"Tertiary Education Quality and Standards Agency (TEQSA), Australia ",4,Doctorate,9,9,2,Business,2,10,770,Doctor of Business Administration,,3,English,1,Doctor of Business Administration,null,107744,107744,107744
+the Tertiary Education Quality and Standards Agency (TEQSA),7,Master's,8,8,2,Business,2,10,770,Master of Applied Finance and Wealth Management,,1,,2,Master of Applied Finance and Wealth Management,null,114784,86750,158767
+"TEQSA, Australia, MOHESR & CAA UAE",7,Master's,8,8,2,Business,2,10,770,Master of Business Administration (Executive),,2,English,1,,null,86750,86750,158767
+"TEQSA, ABEST 21",7,Master's,8,8,2,Business,2,10,770,Master of Business Administration (Global),,1,English,1,,null,158767,86750,158767
+"TEQSA, Australia",7,Master's,8,8,2,Business,2,10,770,Master of Global Business,,1,English,1,,null,145447,86750,158767
+"Tertiary Education Quality and Standards Agency (TEQSA), Australia ",7,Master's,8,8,8,Information Technology,8,12,770,Master of Artificial Intelligence in Business,,2,,2,Master Of Artificial Intelligence In Business,null,143967,86750,158767
+"MOHESR,NECHE EQUIS,AMBA",2,Bachelor's,7,7,2,Business,2,10,772,Bachelor of Business Administration,,4,,1,Bachelor of Business Administration,null,826800,826800,826800
+"AMBA, NASC, AACSB, MOHESR",7,Master's,8,8,2,Business,2,10,772,Master of Business Administration,,1,English,1,,null,299000,159150,329000
+"NASC, AACSB, MOHESR",7,Master's,8,8,2,Business,2,10,772,Master of Science in Management,,1,English,1,,null,184300,159150,329000
+"ACCA, CIMA",2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Accounting and Finance,,3,English,1,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Data Analytics),,3,,2,,null,188946,0,188946
+,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Economics),,3,,2,,null,188946,0,188946
+"CIM, CIMA, FMI",2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Finance),,3,English,1,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Human Resource Management),,3,English,1,,null,188946,0,188946
+"CIM, CIMA, FMI",2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Innovation and Entrepreneurship),,3,English,1,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Marketing),,3,English,1,,null,188946,0,188946
+"CIM, CIMA, FMI",2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Project Management),,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Supply Chain and Logistics),,3,,1,Bachelor of Arts Honours Business Management (Supply Chain and Logistics),null,188946,0,188946
+,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Sustainability),,3,,2,,null,188946,0,188946
+,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Business Management (Tourism and Events),,3,,2,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours International Business,,3,English,1,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Arts Honours Marketing,,3,English,1,,null,188946,0,188946
+"ACCA, CIMA",2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Science Honours Business Accounting,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,2,Business,2,10,774,Bachelor of Science Honours Financial Services,,1,,1,Bachelor of Science Honours Financial Services,null,62982,0,188946
+,2,Bachelor's,7,7,3,Education,3,2,774,Bachelor of Arts Honours Education Studies,,3,,1,Bachelor of Arts Honours Education Studies,null,188946,0,188946
+,2,Bachelor's,7,7,3,Education,3,2,774,Bachelor of Science Honours Psychology with Education,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,4,Engineering,4,8,774,Bachelor of Engineering Honours Computer Systems Engineering,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,4,Engineering,4,8,774,Bachelor of Engineering Honours Electronic Engineering,,3,,1,Bachelor of Engineering Honours Electronic Engineering,null,188946,0,188946
+NA,2,Bachelor's,7,7,6,Health and Medicine,6,4,774,Bachelor of Science Honours Sport and Exercise Science,,3,,1,Bachelor of Science Honours Sport and Exercise Science,null,188946,0,188946
+,2,Bachelor's,7,7,7,Humanities,7,5,774,Bachelor of Arts Honours Creative Writing and Journalism,,3,,1,Bachelor of Arts Honours Creative Writing and Journalism,null,188946,0,188946
+,2,Bachelor's,7,7,7,Humanities,7,5,774,Bachelor of Science Honours Psychology,,3,,1,Bachelor of Science Honours Psychology,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,7,Humanities,7,5,774,Bachelor of Science Honours Psychology with Counselling Skills,,3,English,1,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,7,Humanities,7,5,774,Bachelor of Science Honours Psychology with Human Resource Management,,3,English,1,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,7,Humanities,7,5,774,Bachelor of Science Honours Psychology with Marketing ,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,8,Information Technology,8,12,774,Bachelor of Science Honours Artificial Intelligence and Data Science,,3,,2,,null,188946,0,188946
+,2,Bachelor's,7,7,8,Information Technology,8,12,774,Bachelor of Science Honours Business Computing and Data Analytics,,3,,2,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,8,Information Technology,8,12,774,Bachelor of Science Honours Business Information Systems,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,8,Information Technology,8,12,774,Bachelor of Science Honours Cyber Security and Digital Forensics,,3,,1,Bachelor of Science Honours Cyber Security and Digital Forensics,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,8,Information Technology,8,12,774,Bachelor of Science Honours Information Technology,,3,English,1,,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,8,Information Technology,8,12,774,Bachelor of Science Honours Information Technology and Business Information Systems,,1,English,1,Bachelor of Science Honours Information Technology and Business Information Systems,null,50000,0,188946
+,2,Bachelor's,7,7,9,Law,9,7,774,Bachelor of Arts Honours Law ,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,9,Law,9,7,774,Bachelor of Laws Honours Commercial Law,,3,English,1,Bachelor of Laws (LLB) Honours Commercial Law,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,9,Law,9,7,774,Bachelor of Laws Honours Law,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,9,Law,9,7,774,Bachelor of Laws Honours Law Honours with International Relations,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,9,Law,9,7,774,Bachelor of Laws Honours Law with Criminology,,3,,1,Bachelor of Laws Honours Law with Criminology,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,10,Media and Design,10,1,774,"Bachelor of Arts Honours Advertising, Public Relations and Branding",,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,10,Media and Design,10,1,774,Bachelor of Arts Honours Digital Media and Communications,,3,,1,Bachelor of Arts Honours Digital Media and Communications,null,188946,0,188946
+,2,Bachelor's,7,7,10,Media and Design,10,1,774,Bachelor of Arts Honours Fashion,,3,,1,Bachelor of Arts Honours Fashion (Design Technologies),null,188946,0,188946
+Black Magic Certified Academic Partner,2,Bachelor's,7,7,10,Media and Design,10,1,774,Bachelor of Arts Honours Film,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,10,Media and Design,10,1,774,Bachelor of Arts Honours Graphic Design,,3,English,1,,null,188946,0,188946
+,2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,774,Bachelor of Science Honours Psychology with Criminology,,3,,1,Bachelor of Science Honours Psychology with Criminology,null,188946,0,188946
+UK's QAA,2,Bachelor's,7,7,12,Tourism and Hospitality,12,3,774,Bachelor of Science Honours International Tourism Management ,,3,English,1,,null,188946,0,188946
+UK's QAA,5,Foundation,1,1,12,Tourism and Hospitality,12,3,774,International Foundation Certificate Programme ,,1,English,1,,null,49074,49074,49074
+,7,Master's,8,8,1,Architecture and Construction,1,9,774,Master of Science Engineering Management,,2,English,1,,null,74263,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration,,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Artificial Intelligence and Business Analytics),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Aviation Management),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Business Analytics),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Finance),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Healthcare Management),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Hospitality and Events Management),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Innovation and Entrepreneurship),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Marketing),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Operations and Supply Chain Management),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Project Management),,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Real Estate) ,,2,,2,,null,114125,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Executive Master of Business Administration (Sustainability),,2,,2,,null,82400,52500,167100
+CIPD,7,Master's,8,8,2,Business,2,10,774,Master of Arts Human Resource Management,,2,English,2,,null,102794,52500,167100
+CIPD,7,Master's,8,8,2,Business,2,10,774,Master of Arts Human Resource Management and Development,,2,English,2,,null,74263,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Arts International Business Management ,,2,English,1,Master of Arts International Business Management ,null,74263,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Arts International Relations and Diplomacy,,2,,1,Master of Arts International Relations and Diplomacy,null,74263,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Arts Strategic Human Resource Management,,1,,2,,null,74263,52500,167100
+CIMA,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration,,2,English,2,,null,82400,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Artificial Intelligence and Business Analytics),,2,,2,,null,82400,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Aviation Management),,2,,2,,null,82400,52500,167100
+CIMA,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Business Analytics),,2,English,2,MBA,null,82400,52500,167100
+CIMA,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Finance),,2,English,2,MBA,null,82400,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Hospitality and Events Management),,2,,2,,null,82400,52500,167100
+CIMA,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Innovation and Entrepreneurship),,2,English,2,MBA,null,82400,52500,167100
+CIMA,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Marketing),,2,English,2,MBA,null,82400,52500,167100
+CIMA,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Operations and Supply Chain Management),,2,English,2,MBA,null,82400,52500,167100
+CIMA,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Project Management),,2,,2,,null,82400,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Real Estate),,2,,2,,null,82400,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Business Administration (Sustainability) ,,2,,2,,null,82400,52500,167100
+GARP,7,Master's,8,8,2,Business,2,10,774,Master of Science Banking and Finance,,2,English,1,,null,74263,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Science Financial Technology,,2,,2,,null,77250,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Science Global Business Management,,2,,2,,null,74263,52500,167100
+,7,Master's,8,8,2,Business,2,10,774,Master of Science International Banking and Finance,,2,,1,Master of Science International Banking and Finance,null,74263,52500,167100
+CFA,7,Master's,8,8,2,Business,2,10,774,Master of Science Investment Management,,2,English,1,Master of Science Investment Management,null,74263,52500,167100
+CIM,7,Master's,8,8,2,Business,2,10,774,Master of Science Strategic Marketing,,2,English,1,Master of Science Strategic Marketing,null,85593,52500,167100
+,7,Master's,8,8,3,Education,3,2,774,Master of Arts Education,,2,,1,Master of Arts Education,null,74263,52500,167100
+UK's QAA,7,Master's,8,8,3,Education,3,2,774,Master of Arts Education (Learning and Teaching),,2,English,1,,null,74263,52500,167100
+,7,Master's,8,8,3,Education,3,2,774,Master of Arts Education (Special Educational Needs and Disability),,2,,2,,null,74263,52500,167100
+UK's QAA,7,Master's,8,8,3,Education,3,2,774,Master of Arts Education (Teaching and Learning),,2,English,1,,null,74263,52500,167100
+,7,Master's,8,8,3,Education,3,2,774,Master of Arts Education (Technology Integration and Practice),,2,,2,,null,74263,52500,167100
+CIMA,7,Master's,8,8,6,Health and Medicine,6,4,774,Master of Business Administration (Healthcare Management),,2,,2,,null,82400,52500,167100
+QAA,7,Master's,8,8,6,Health and Medicine,6,4,774,Master of Science Clinical Health Psychology and Wellbeing,,2,,1,Master of Science Clinical Health Psychology and Wellbeing,null,91361,52500,167100
+NA,7,Master's,8,8,6,Health and Medicine,6,4,774,Master of Science Strength and Conditioning,,2,,1,Master of Science Strength and Conditioning,null,77250,52500,167100
+UK's QAA,7,Master's,8,8,7,Humanities,7,5,774,Master of Arts Education (Leadership and Management),,2,English,1,,null,74263,52500,167100
+,7,Master's,8,8,7,Humanities,7,5,774,Master Of Arts Global Governance and Sustainable Development ,,2,English,1,Master Of Arts Global Governance and Sustainable Development ,null,74263,52500,167100
+UK's QAA,7,Master's,8,8,7,Humanities,7,5,774,Master of Arts International Relations,,2,English,1,,null,74263,52500,167100
+UK's QAA,7,Master's,8,8,7,Humanities,7,5,774,Master of Science Applied Psychology ,,2,English,1,,null,91361,52500,167100
+,7,Master's,8,8,8,Information Technology,8,12,774,Master of Science Cyber Security and Emerging Threats ,,2,,1,Master of Science Cyber Security and Pen Testing,null,74263,52500,167100
+UK's QAA,7,Master's,8,8,8,Information Technology,8,12,774,Master of Science Data Science,,2,,2,,null,74263,52500,167100
+,7,Master's,8,8,8,Information Technology,8,12,774,Master of Science Data Science and Artificial Intelligence,,2,,2,,null,74263,52500,167100
+,7,Master's,8,8,8,Information Technology,8,12,774,Master of Science Information Systems and Data Management for Business,,2,,1,Master of Science Information Systems and Data Management for Business,null,74263,52500,167100
+,7,Master's,8,8,8,Information Technology,8,12,774,Master of Science Network Management and Cloud Computing,,2,English,1,,null,74263,52500,167100
+,7,Master's,8,8,8,Information Technology,8,12,774,Master of Science Robotics,,2,English,1,Master of Science Robotics,null,74263,52500,167100
+,7,Master's,8,8,8,Information Technology,8,12,774,Master of Science Sport Performance Analysis,,2,,1,Master of Science Sport Performance Analysis,null,77250,52500,167100
+,7,Master's,8,8,9,Law,9,7,774,Master of Laws Advanced Legal Practice (SQE Pathway),,2,,1,Master of Laws Advanced Legal Practice (SQE Pathway),null,74263,52500,167100
+,7,Master's,8,8,9,Law,9,7,774,Master of Laws International Business and Commercial Law,,2,,1,Master of Laws International Business and Commercial Law,null,74263,52500,167100
+,7,Master's,8,8,9,Law,9,7,774,Master of Laws International Business Law,,2,English,1,,null,74263,52500,167100
+,7,Master's,8,8,9,Law,9,7,774,Master of Laws International Law,,2,English,1,,null,74263,52500,167100
+,7,Master's,8,8,9,Law,9,7,774,Master of Laws International Law and Human Rights,,2,,1,Master of Laws International Law and Human Rights,null,74263,52500,167100
+,7,Master's,8,8,9,Law,9,7,774,Master of Laws Law,,2,English,1,Master of Laws (LLM) Law,null,74263,52500,167100
+QAA,7,Master's,8,8,9,Law,9,7,774,Master of Laws Legal Practice (Solicitors Qualifying Examination Pathway),,2,,2,,null,95481,52500,167100
+,7,Master's,8,8,9,Law,9,7,774,Master of Science Legal Technology,,2,,2,,null,77250,52500,167100
+CIM,7,Master's,8,8,10,Media and Design,10,1,774,Master of Science Digital Marketing and Analytics,,2,,2,,null,85593,52500,167100
+CIM,7,Master's,8,8,10,Media and Design,10,1,774,Master of Science Marketing Communications and Brand Management,,2,,2,,null,85593,52500,167100
+,8,Postgraduate Certificate,2,2,2,Business,2,10,774,Postgraduate Certificate in Business,,2,,2,,null,37132,30000,37132
+,9,Postgraduate Diploma,3,3,2,Business,2,10,774,Postgraduate Diploma in Business,,2,,2,,null,74263,74263,74263
+Iran Ministry of Higher Education,2,Bachelor's,7,7,1,Architecture and Construction,1,9,775,Bachelor of Architecture Engineering,,4,English,1,,null,127192,102400,1271926
+Iran Ministry of Higher Education,2,Bachelor's,7,7,2,Business,2,10,775,Bachelor of Business Management,,4,English,1,,null,103448,102400,1271926
+Iran Ministry of Higher Education,2,Bachelor's,7,7,4,Engineering,4,8,775,Bachelor of Science in Computer Engineering,,4,English,1,Bachelor of Computer Engineering ,null,1271926,102400,1271926
+Iran Ministry of Higher Education,2,Bachelor's,7,7,7,Humanities,7,5,775,Bachelor of Arts Psychology,,4,,1,Bachelor of Psychology,null,103408,102400,1271926
+Iran Ministry of Higher Education,2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,775,Bachelor of Science Nutrition Science,,4,,1,Bachelor of Nutrition Science ,null,110880,102400,1271926
+Iran Ministry of Higher Education,7,Master's,8,8,1,Architecture and Construction,1,9,775,Master of Architecture Engineering,,2,English,1,,null,83382,61215,83382
+Iran Ministry of Higher Education,7,Master's,8,8,2,Business,2,10,775,Master of Business Administration,,2,English,1,,null,75680,61215,83382
+ASIC,7,Master's,8,8,8,Information Technology,8,12,775,Master of Computer Engineering,,2,English,1,,null,76335,61215,83382
+Iran Ministry of Higher Education,7,Master's,8,8,9,Law,9,7,775,Master of Law,,2,Persian/English,1,,null,75680,61215,83382
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,2,Business,2,10,777,Bachelor of Business Administration (Honours),,4,,2,,null,157720,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering Chemical Engineering,,4,English,1,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering Civil Engineering,,4,English,1,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering Computer Science,,4,English,1,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering Electrical and Electronics Engineering,,4,English,1,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering Electronics and Communication Engineering,,4,English,1,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering in Architectural and Urban Engineering,,4,,2,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering in Biotechnology with Specialization in Applied Molecular Biology,,4,,2,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,"Bachelor of Engineering in Chemical with Specialization in Energy, Environment, and Sustainability",,4,,2,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering in Electronics and Computer Engineering ,,4,,2,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering in Mathematics and Computing,,4,,1,Bachelor of Engineering in Mathematics and Computing,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering in Mechanical with Specialization in Aerospace,,4,,2,,null,220780,140000,220780
+NAAC,2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering in Robotics and Industrial Automation,,4,,2,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,4,Engineering,4,8,777,Bachelor of Engineering Mechanical Engineering,,4,English,1,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,777,Bachelor of Engineering Biotechnology,,4,English,2,,null,220780,140000,220780
+"National Assessment and Acreditation Council, India (NAAC)",4,Doctorate,9,9,4,Engineering,4,8,777,Doctor of Philosophy,,3,English,1,,null,36000,8000,36000
+,4,Doctorate,9,9,4,Engineering,4,8,777,Doctor of Philosophy (Dual Award with the Royal Melbourne Institute of Technology),,4,,1,Doctor of Philosophy (Dual Award with the Royal Melbourne Institute of Technology),null,8000,8000,36000
+"National Assessment and Acreditation Council, India (NAAC)",7,Master's,8,8,2,Business,2,10,777,Master of Business Administration,,2,English,1,,null,67420,0,214370
+"National Assessment and Acreditation Council, India (NAAC)",7,Master's,8,8,2,Business,2,10,777,MASTER OF BUSINESS ADMINISTRATION IN BUSINESS ANALYTICS,,2,,1,MASTER OF BUSINESS ADMINISTRATION IN BUSINESS ANALYTICS,null,67420,0,214370
+"National Assessment and Acreditation Council, India (NAAC)",7,Master's,8,8,4,Engineering,4,8,777,MASTER OF ENGINEERING IN CIVIL WITH SPECIALIZATION IN INFRASTRUCTURE ENGINEERING AND MANAGEMENT,,2,,1,MASTER OF ENGINEERING IN CIVIL WITH SPECIALIZATION IN INFRASTRUCTURE ENGINEERING AND MANAGEMENT,null,67420,0,214370
+"National Assessment and Acreditation Council, India (NAAC)",7,Master's,8,8,4,Engineering,4,8,777,Master of Engineering in Design Engineering,,2,English,1,,null,67420,0,214370
+"National Assessment and Acreditation Council, India (NAAC)",7,Master's,8,8,4,Engineering,4,8,777,Master of Engineering in Electrical with specialization in Power Electronics and Drives,,2,English,2,,null,67420,0,214370
+"National Assessment and Acreditation Council, India (NAAC)",7,Master's,8,8,4,Engineering,4,8,777,Master of Engineering in Software Systems,,2,English,1,,null,67420,0,214370
+,7,Master's,8,8,8,Information Technology,8,12,778,Master of Science (Computer Science),,2,English,1,,null,22000,20000,48400
+"AMBA, AACSB and EQUIS",7,Master's,8,8,2,Business,2,10,779,Executive Master of Business Administration,,2,English,1,Executive Master of Business Administration,null,225164,0,225164
+Royal Aeronautical  Society (RAeS),7,Master's,8,8,11,Natural and Physical Sciences,11,6,779,Master of Science Air Safety Management ,,3,English,1,MSc Air Safety Management ,null,103094,0,225164
+Royal Aeronautical  Society (RAeS),7,Master's,8,8,11,Natural and Physical Sciences,11,6,779,Master of Science Air Transport Management ,,3,English,1,MSc Air Safety Management ,null,103094,0,225164
+Royal Aeronautical I Society (RAeS),7,Master's,8,8,11,Natural and Physical Sciences,11,6,779,Master of Science Aircraft Maintenance Management ,,3,English,1,MSc Aircraft Maintenance Management,null,103094,0,225164
+Royal Aeronautical I Society (RAeS),7,Master's,8,8,11,Natural and Physical Sciences,11,6,779,Master of Science Airport Management,,3,English,2,,null,103094,0,225164
+CAA,7,Master's,8,8,2,Business,2,10,780,Executive Master in Business Administration (MOE),,2,,1,,null,523343,523343,528674
+,7,Master's,8,8,2,Business,2,10,780,Executive Masters of Business Administration,,2,English,1,EMBA ,null,528674,523343,528674
+RIBA,2,Bachelor's,7,7,1,Architecture and Construction,1,9,781,Bachelor of Architecture,,5,English,1,,null,231000,0,231000
+,2,Bachelor's,7,7,2,Business,2,10,781,Bachelor of Business Administration,,3,English,1,,null,135450,0,231000
+,2,Bachelor's,7,7,2,Business,2,10,781,Bachelor of Business Administration (Honours),,4,,1,Bachelor of Business Administration (Honours),null,180600,0,231000
+,2,Bachelor's,7,7,2,Business,2,10,781,Bachelor of Commerce (Honours) Professional ,,4,,1,Bachelor of Commerce (Honours) Professional ,null,157500,0,231000
+,2,Bachelor's,7,7,2,Business,2,10,781,Bachelor of Commerce (Professional),,3,English,1,Bachelor of Commerce (Professional),null,126000,0,231000
+,2,Bachelor's,7,7,4,Engineering,4,8,781,Bachelor of Technology in Civil Engineering,,4,English,1,,null,201600,0,231000
+,2,Bachelor's,7,7,4,Engineering,4,8,781,Bachelor of Technology in Electrical & Electronics Engineering,,4,English,1,B.Tech.Electrical & Electronics Engineering,null,212940,0,231000
+,2,Bachelor's,7,7,4,Engineering,4,8,781,Bachelor of Technology in Mechanical Engineering,,4,English,1,,null,212940,0,231000
+,2,Bachelor's,7,7,4,Engineering,4,8,781,Bachelor of Technology in Mechatronics,,4,English,1,Bachelor of Technology in Mechatronics Engineering,null,212940,0,231000
+-,2,Bachelor's,7,7,7,Humanities,7,5,781,Bachelor of Arts (Honours) in English,,4,,1,Bachelor of Arts (Honours) in English,null,157500,0,231000
+0,2,Bachelor's,7,7,7,Humanities,7,5,781,Bachelor of Arts (Honours) in Psychology,,4,,1,Bachelor of Arts (Honours) in Psychology,null,157500,0,231000
+-,2,Bachelor's,7,7,7,Humanities,7,5,781,Bachelor of Arts (Honours) in Sociology,,4,,1,"•	Bachelor of Arts (Honours) in Sociology",null,157500,0,231000
+,2,Bachelor's,7,7,7,Humanities,7,5,781,Bachelor of Science (Honours) in Applied Psychology,,4,,2,,null,191100,0,231000
+,2,Bachelor's,7,7,7,Humanities,7,5,781,Bachelor of Science in Applied Psychology,,3,,2,,null,143325,0,231000
+,2,Bachelor's,7,7,8,Information Technology,8,12,781,Bachelor of Science in Animation,,3,,1,Bachelor of Science in Animation,null,132300,0,231000
+,2,Bachelor's,7,7,8,Information Technology,8,12,781,Bachelor of Science in Information Systems & Management,,3,English,2,,null,143325,0,231000
+,2,Bachelor's,7,7,8,Information Technology,8,12,781,Bachelor of Technology (Honours) in Computer Science & Engineering   ,,4,,1,Bachelor of Technology (Honours) in Computer Science & Engineering   ,null,201600,0,231000
+,2,Bachelor's,7,7,8,Information Technology,8,12,781,Bachelor of Technology (Honours) in Mechanical Engineering,,4,,1,Bachelor of Technology (Honours) in Mechanical Engineering,null,212940,0,231000
+,2,Bachelor's,7,7,8,Information Technology,8,12,781,Bachelor of Technology in Computer Science and Engineering,,4,English,1,Bachelor of Technology in Computer Science and Engineering,null,201600,0,231000
+,2,Bachelor's,7,7,8,Information Technology,8,12,781,Bachelor of Technology in Computer Science and Financial Technology,,4,,1,Bachelor of Technology in Computer Science and Financial Technology,null,212940,0,231000
+,2,Bachelor's,7,7,8,Information Technology,8,12,781,Bachelor of Technology in Data Science and Engineering,,4,,1,Bachelor of Technology in Data Science and Engineering,null,212940,0,231000
+,2,Bachelor's,7,7,10,Media and Design,10,1,781,Bachelor of Arts (Honours)  in Media & Communication,,4,,1,Bachelor of Arts (Honours)  in Media & Communication,null,193200,0,231000
+0,2,Bachelor's,7,7,10,Media and Design,10,1,781,Bachelor of Arts (Honours) in Filmmaking ,,4,,1,"•	Bachelor of Arts (Honours) in Filmmaking ",null,157500,0,231000
+,2,Bachelor's,7,7,10,Media and Design,10,1,781,Bachelor of Arts in Film Studies & Television Production ,,3,,2,,null,126000,0,231000
+,2,Bachelor's,7,7,10,Media and Design,10,1,781,Bachelor of Arts in Media & Communication,,3,English,1,,null,144900,0,231000
+,2,Bachelor's,7,7,10,Media and Design,10,1,781,Bachelor of Design (Interior Design),,4,English,1,,null,176400,0,231000
+,2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,781,Bachelor of Science (Honours) in Biotechnology,,4,,1,Bachelor of Science (Honours) in Biotechnology,null,201600,0,231000
+,2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,781,Bachelor of Science (Honours) in Food and Nutrition Science,,4,,2,Bachelor of Science (Honours) in Food and Nutrition Science,null,212940,0,231000
+,2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,781,Bachelor of Science in Biotechnology,,3,English,1,Bachelor of Science in Biotechnology,null,151200,0,231000
+,2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,781,Bachelor of Science in Food and Nutrition Science,,3,English,2,,null,159705,0,231000
+-,2,Bachelor's,7,7,13,Undeclared,13,13,781,Bachelor of Arts (Honours),,4,,1,Bachelor of Arts (Honours),null,168000,0,231000
+,4,Doctorate,9,9,4,Engineering,4,8,781,Doctor of Philosophy,,3,English,1,,null,75600,75600,75600
+,4,Doctorate,9,9,11,Natural and Physical Sciences,11,6,781,Doctor of Philosophy in Biotechnology,,3,English,1,,null,75600,75600,75600
+,5,Foundation,1,1,5,Foundation,5,11,781,Certificate Program in Interior Design,,1,English,2,,null,34125,31500,34125
+,5,Foundation,1,1,5,Foundation,5,11,781,Foundation,,1,English,2,,null,34125,31500,34125
+,7,Master's,8,8,1,Architecture and Construction,1,9,781,Master of Design in Interior Design,,2,,1,,null,78750,60000,106470
+,7,Master's,8,8,1,Architecture and Construction,1,9,781,Master of Technology in Energy Systems and Management,,2,,1,Master of Technology in Energy Systems and Management,null,78750,60000,106470
+,7,Master's,8,8,2,Business,2,10,781,Master of Business Administration (International Business),,2,,1,Master of Business Administration (International Business),null,106470,60000,106470
+,7,Master's,8,8,4,Engineering,4,8,781,Master of Technology in Civil Engineering (Construction Engineering and Management),,2,English,1,Master of Technology in Construction Engineering and Management,null,78750,60000,106470
+,7,Master's,8,8,4,Engineering,4,8,781,Master of Technology in Engineering Management,,2,English,1,Master of Technology in Engineering Management,null,78750,60000,106470
+,7,Master's,8,8,4,Engineering,4,8,781,Master of Technology in Mechanical Engineering (Manufacturing Technology and Automation),,2,English,1,Master of Technology in Manufacturing Engineering and Technology,null,78750,60000,106470
+,7,Master's,8,8,6,Health and Medicine,6,4,781,Master of Science (Food Science and Safety),,2,,2,,null,86100,60000,106470
+,7,Master's,8,8,6,Health and Medicine,6,4,781,Master of Science in Medical Biotechnology,,2,English,1,Master of Science in Medical Biotechnology,null,86100,60000,106470
+,7,Master's,8,8,6,Health and Medicine,6,4,781,Master of Science in Nutrition and Dietetics  ,,2,,2,,null,86100,60000,106470
+,7,Master's,8,8,7,Humanities,7,5,781,Master of Science in Applied Psychology,,2,,2,,null,78750,60000,106470
+,7,Master's,8,8,8,Information Technology,8,12,781,Master of Science in Information Science,,2,English,2,,null,78750,60000,106470
+,7,Master's,8,8,8,Information Technology,8,12,781,Master of Technology in Computer Science and Engineering (Information Security),,2,,1,Master Of Technology In Computer Science And Information Security,null,78750,60000,106470
+,7,Master's,8,8,10,Media and Design,10,1,781,Master of Arts in Media & Communication,,2,English,1,,null,78750,60000,106470
+,7,Master's,8,8,10,Media and Design,10,1,781,Master of Design in Sustainable Design,,2,,1,,null,78750,60000,106470
+,7,Master's,8,8,11,Natural and Physical Sciences,11,6,781,Master of Science in Molecular Biology and Human Genetics,,2,English,1,Master of Science in Molecular Biology and Human Genetics,null,86100,60000,106470
+,9,Postgraduate Diploma,3,3,2,Business,2,10,781,Post Graduate Diploma in Business Administration ,,1,,2,,null,38850,30000,41475
+,9,Postgraduate Diploma,3,3,2,Business,2,10,781,Post Graduate Diploma in Logistics and Supply Chain,,1,English,1,PG Diploma in Logistics and Supply ,null,41475,30000,41475
+,9,Postgraduate Diploma,3,3,8,Information Technology,8,12,781,Post Graduate Diploma in Cyber Security,,1,,2,,null,41475,30000,41475
+,9,Postgraduate Diploma,3,3,8,Information Technology,8,12,781,Post Graduate Diploma in Data Science,,1,English,2,,null,41475,30000,41475
+"EQUIS, AACB, AMBA's & CAA",7,Master's,8,8,2,Business,2,10,782,Global Executive Master of Business Administration ,,2,English,1,,null,206905,77574,251319
+"EQUIS, AACB, AMBA's & CAA",7,Master's,8,8,2,Business,2,10,782,Manchester Global Finance (Accelerated) MBA,,2,English,1,,null,186440,77574,251319
+"EQUIS, AACB, AMBA's & CAA",7,Master's,8,8,2,Business,2,10,782,Manchester Global Master of Business Administration,,2,English,1,,null,198828,77574,251319
+"AACSB, EQUIS, AMBA",7,Master's,8,8,2,Business,2,10,782,Master of Business Administration - Kelley Manchester Global MBA,,2,English,1,Master of Business Administration - Kelly Manchester Global MBA,null,251319,77574,251319
+,7,Master's,8,8,2,Business,2,10,782,Master of Science - Real Estate,,2,,1,,null,82377,77574,251319
+CAA,7,Master's,8,8,2,Business,2,10,782,Master of Science Financial Management,,2,,1,Master of Science Financial Management,null,107982,77574,251319
+CAA,7,Master's,8,8,3,Education,3,2,782,Master of Arts - Educational Leadership in Practice,,2,,2,,null,89390,77574,251319
+,8,Postgraduate Certificate,2,2,6,Health and Medicine,6,4,782,Postgraduate Certificate Medical and Health Education,,1,,1,Postgraduate Certificate Medical and Health Education,null,34452,34452,34452
+TEQSA (Australia),2,Bachelor's,7,7,8,Information Technology,8,12,784,Bachelor of Computer Science,,3,,1,Bachelor of Computer Science,null,154560,133800,154560
+TEQSA (Australia),2,Bachelor's,7,7,10,Media and Design,10,1,784,Bachelor of Animation,,3,English,1,,null,154560,133800,154560
+TEQSA (Australia),2,Bachelor's,7,7,10,Media and Design,10,1,784,Bachelor of Audio,,3,English,1,,null,154560,133800,154560
+TEQSA (Australia),2,Bachelor's,7,7,10,Media and Design,10,1,784,Bachelor of Design and Visual Communication,,3,English,1,,null,154560,133800,154560
+TEQSA (Australia),2,Bachelor's,7,7,10,Media and Design,10,1,784,Bachelor of Film (Production),,3,English,1,,null,154560,133800,154560
+TEQSA (Australia),2,Bachelor's,7,7,10,Media and Design,10,1,784,Bachelor of Games Development (Games Design),,3,,1,Bachelor of Games Development (Games Design),null,154560,133800,154560
+TEQSA (Australia),2,Bachelor's,7,7,10,Media and Design,10,1,784,Bachelor of Games Development (Games Programming),,3,,1,Bachelor of Games Development (Games Programming),null,154560,133800,154560
+,5,Foundation,1,1,5,Foundation,5,11,784,SAE Foundation,,1,,2,,null,49680,19320,49680
+AACSB,2,Bachelor's,7,7,2,Business,2,10,502545,Bachelor in International Management ,,4,,1,,null,210000,210000,210000
+"CIPS,AACSB",7,Master's,8,8,2,Business,2,10,502545,Master in International Logistics and Port Management ,,2,,1,,null,126000,118000,126000
+"AACSB,CIM",7,Master's,8,8,2,Business,2,10,502545,Masters in International Marketing and Business Development (IMBD),,2,,2,,null,118000,118000,126000
+CAA,2,Bachelor's,7,7,9,Law,9,7,500496,THE BACHELOR OF LAWS (LL.B. PROGRAM) (MOE),,4,,2,,null,400000,400000,400000
+CAA,7,Master's,8,8,9,Law,9,7,500496,LL.M. IN INTERNATIONAL BUSINESS LAW (MOE),,1,,1,,null,160000,160000,160000
+CAA,2,Bachelor's,7,7,2,Business,2,10,787,Bachelor of Science in Business Management,,4,English,1,,null,225000,162500,250000
+CAA,2,Bachelor's,7,7,4,Engineering,4,8,787,Bachelor of Science in Electro-‎Mechanical Engineering,,4,English,1,,null,250000,162500,250000
+CAA,2,Bachelor's,7,7,8,Information Technology,8,12,787,Bachelor of Science in Computer Science Artificial Intelligence,,4,English,1,,null,225000,162500,250000
+,2,Bachelor's,7,7,9,Law,9,7,787,BACHELOR OF LAW,,4,,2,,null,225000,162500,250000
+CAA,4,Doctorate,9,9,1,Architecture and Construction,1,9,787,Doctor of Philisophy in Sustainable Built Environments,,3,English,1,,null,225000,200000,250000
+CAA,4,Doctorate,9,9,2,Business,2,10,787,Doctor of Philosophy in Business Management,,3,English,1,,null,250000,200000,250000
+CAA,4,Doctorate,9,9,2,Business,2,10,787,Doctor of Philosophy in Project Management,,3,English,1,,null,250000,200000,250000
+,4,Doctorate,9,9,2,Business,2,10,787,PROFESSIONAL DOCTORATE IN BUSINESS ADMINISTRATION,,3,,1,,null,250000,200000,250000
+CAA,4,Doctorate,9,9,3,Education,3,2,787,Doctor of Education,,3,English,1,,null,200000,200000,250000
+CAA,4,Doctorate,9,9,3,Education,3,2,787,Doctor of Philosophy in Education,,3,English,1,,null,200000,200000,250000
+CAA,4,Doctorate,9,9,8,Information Technology,8,12,787,Doctor of Philosophy in Computer Science,,3,English,1,,null,225000,200000,250000
+,4,Doctorate,9,9,9,Law,9,7,787,DOCTOR OF PHILOSOPHY IN LAW,,3,,2,,null,225000,200000,250000
+,7,Master's,8,8,1,Architecture and Construction,1,9,787,Master of Science in Enterprise Project Risk Management,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,1,Architecture and Construction,1,9,787,Master of Science in Sustainable Design of The Built Environment,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,2,Business,2,10,787,Master of Business Administration,,1,English,1,,null,85000,0,85000
+,7,Master's,8,8,2,Business,2,10,787,Master of Business Administration Finance,,1,English,1,,null,85000,0,85000
+,7,Master's,8,8,2,Business,2,10,787,Master of Business Administration General,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,2,Business,2,10,787,Master of Business Administration Human Resource Management ,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,2,Business,2,10,787,Master of Business Administration Marketing,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,2,Business,2,10,787,Master of Business Administration Sustainability,,1,English,1,,null,85000,0,85000
+,7,Master's,8,8,2,Business,2,10,787,Master of Science in Finance and Risk Management,,1,,1,,null,85000,0,85000
+Associations of Project Management (APM); Global Alliance for Project Performance  Standards (GAPPS); PMI GAC ,7,Master's,8,8,2,Business,2,10,787,Master of Science in Project Management,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,4,Engineering,4,8,787,Master of Science in Engineering Management General,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,4,Engineering,4,8,787,Master of Science in Engineering Management Maintenance And Reliability,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,4,Engineering,4,8,787,Master of Science in Structural Engineering ,,1,English,1,,null,85000,0,85000
+CAA,7,Master's,8,8,8,Information Technology,8,12,787,Master of Science in Artificial Intelligence ,,1,English,1,,null,85000,0,85000
+,7,Master's,8,8,8,Information Technology,8,12,787,Master of Science in Cyber Security,,1,,2,,null,85000,0,85000
+"Chartered Institute of Building (CIOB), Chartered Institute of Arbitrators (CIArb)",7,Master's,8,8,9,Law,9,7,787,Master of Science in Construction Law and Dispute Resolution,,1,English,1,,null,67000,0,85000
+,8,Postgraduate Certificate,2,2,4,Engineering,4,8,787,Postgraduate Certificate in Engineering Management,,1,English,1,,null,0,0,28500
+CAA,9,Postgraduate Diploma,3,3,1,Architecture and Construction,1,9,787,Postgraduate Diploma in Sustainable Design of The Built Environment ,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,1,Architecture and Construction,1,9,787,Postgraduate Diploma in Sustainable Design of the Built Environment Architectural Design,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,1,Architecture and Construction,1,9,787,Postgraduate Diploma in Sustainable Design of the Built Environment interior Design,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,1,Architecture and Construction,1,9,787,Postgraduate Diploma in Sustainable Design of the Built Environment Smart Buildings,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,1,Architecture and Construction,1,9,787,Postgraduate Diploma in Sustainable Design of the Built Environment Urban Design,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,2,Business,2,10,787,Postgraduate Diploma in Project Management ,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,4,Engineering,4,8,787,Postgraduate Diploma in Engineering Management Energy Management,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,4,Engineering,4,8,787,Postgraduate Diploma in Engineering Management General,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,4,Engineering,4,8,787,Postgraduate Diploma in Engineering Management Maintenance And Reliability ,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,4,Engineering,4,8,787,Postgraduate Diploma in Engineering Management Total Quality Management,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,4,Engineering,4,8,787,Postgraduate Diploma in Structural Engineering ,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,8,Information Technology,8,12,787,Postgraduate Diploma in informatics Knowledge And Data Management,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,8,Information Technology,8,12,787,Postgraduate Diploma in Information Technology Management ,,1,English,1,,null,80000,0,80000
+CAA,9,Postgraduate Diploma,3,3,9,Law,9,7,787,Postgraduate Diploma in Construction Law and Dispute Resolution,,1,English,1,,null,80000,0,80000
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business (Accountancy),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business (Business Analytics),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business (Finance),,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business (Human Resource Management),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business (International Business),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business (Management),,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business (Marketing),,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation (CAA),2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business Administration,,4,English,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Business Information Systems,,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Communication and Media (Digital and Social Media),,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Communication and Media (Global Screen Media),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Communication and Media (Marketing Communications and Advertising),,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor of Communication and Media (Visual Communication Design),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor Of Psychological Science (Human Resource Management),,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor Of Psychological Science (Management),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,788,Bachelor Of Psychological Science (Marketing),,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,4,Engineering,4,8,788,Bachelor of Engineering (Honours) Civil Engineering,,4,,1,,null,262512,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,4,Engineering,4,8,788,Bachelor of Engineering (Honours) Computer and Autonomous Systems Engineering,,4,,2,,null,262512,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,4,Engineering,4,8,788,Bachelor of Engineering (Honours) Electrical and Electronics Engineering,,4,,1,,null,262512,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,4,Engineering,4,8,788,Bachelor of Engineering (Honours) Mechanical Engineering,,4,,2,,null,262512,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,4,Engineering,4,8,788,Bachelor of Engineering (Honours) Mechatronics ,,4,,1,,null,262512,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,4,Engineering,4,8,788,Bachelor of Engineering (Honours) Telecommunications Engineering and Internet of Things,,4,,1,,null,250012,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,4,Engineering,4,8,788,Bachelor of Engineering in Mechanical Engineering,,4,English,1,,null,275310,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,6,Health and Medicine,6,4,788,Bachelor of Nursing (Conversion),,2,,1,,null,80850,68250,275310
+Australian Psychology Accreditation Council (APAC),2,Bachelor's,7,7,7,Humanities,7,5,788,Bachelor of Psychological Science,,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation (CAA); Australian Computer Society (ACS),2,Bachelor's,7,7,8,Information Technology,8,12,788,Bachelor of Computer Science,,4,English,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,8,Information Technology,8,12,788,Bachelor of Computer Science (Artificial Intelligence and Big Data),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,8,Information Technology,8,12,788,Bachelor of Computer Science (Cyber Security),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,8,Information Technology,8,12,788,Bachelor of Computer Science (Game and Mobile Development),,4,,1,,null,241716,68250,275310
+Commission for Academic Accreditation (CAA); Australian Computer Society (ACS),2,Bachelor's,7,7,8,Information Technology,8,12,788,Bachelor of Computer Science in Multimedia and Game Development,,4,English,1,,null,232943,68250,275310
+Commission for Academic Accreditation (CAA); Association of Chartered Certified Accountants (ACCA); Chartered Institute of Management Accountants (CIMA),2,Bachelor's,7,7,10,Media and Design,10,1,788,Bachelor of Communication and Media,,3,English,1,,null,172652,68250,275310
+Commission for Academic Accreditation,2,Bachelor's,7,7,10,Media and Design,10,1,788,Bachelor of Communication and Media (Screen Media Production),,4,,2,,null,241716,68250,275310
+Commission for Academic Accreditation (CAA),4,Doctorate,9,9,2,Business,2,10,788,Doctor of Business Administration,,3,English,1,,null,167500,167500,248063
+Commission for Academic Accreditation,4,Doctorate,9,9,2,Business,2,10,788,Doctor of Philosophy,,4,,1,,null,248063,167500,248063
+,5,Foundation,1,1,5,Foundation,5,11,788,International Foundation Year Program,,1,,2,,null,60000,36750,60000
+Commission for Academic Accreditation (CAA),15,Graduate Certificate,15,15,2,Business,2,10,788,Graduate Certificate in Business,,1,English,1,,null,37662,35868,62770
+Commission for Academic Accreditation (CAA),15,Graduate Certificate,15,15,2,Business,2,10,788,Graduate Certificate in Human Resource Management,,1,English,1,,null,37662,35868,62770
+Commission for Academic Accreditation (CAA),15,Graduate Certificate,15,15,2,Business,2,10,788,Graduate Certificate in Marketing,,1,English,1,,null,37662,35868,62770
+,15,Graduate Certificate,15,15,3,Education,3,2,788,Graduate Diploma in Educational Studies,,1,English,1,,null,62770,35868,62770
+Commission for Academic Accreditaiton,7,Master's,8,8,2,Business,2,10,788,Global Executive Master of Luxury Management ,,2,English,2,,null,148938,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Applied Finance,,2,English,1,,null,107604,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master Of Applied Finance (Financial Technology),,2,,1,,null,112985,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Applied Finance Corporate Treasury,,2,English,1,,null,112985,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Applied Finance Financial Services,,2,English,1,,null,112985,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Applied Finance Investing,,2,English,1,,null,112985,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Applied Finance Islamic Banking and Finance,,2,English,1,,null,107604,78462,175000
+Commission for Academic Accreditation (CAA); Chartered Institute of Management Accountants (CIMA),7,Master's,8,8,2,Business,2,10,788,Master of Business Administration,,2,English,1,,null,115168,78462,175000
+Commission for Academic Accreditation,7,Master's,8,8,2,Business,2,10,788,Master of Business Analytics,,2,,2,,null,112985,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Business Human Resource Management,,2,English,1,,null,89670,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Business Management,,2,English,1,,null,89670,78462,175000
+Commission for Academic Accreditation (CAA); Chartered Institute of Marketing (CIM),7,Master's,8,8,2,Business,2,10,788,Master of Business Marketing,,2,English,1,,null,89670,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Engineering Management,,2,English,1,,null,95973,78462,175000
+Commission for Academic Accreditation,7,Master's,8,8,2,Business,2,10,788,Master of Financial Management,,2,,1,,null,112985,78462,175000
+Commission for Academic Accreditation,7,Master's,8,8,2,Business,2,10,788,Master of Human Resource Management,,2,,2,,null,112985,78462,175000
+Commission for Academic Accreditation,7,Master's,8,8,2,Business,2,10,788,Master of Innovation and Entrepreneurship,,2,,1,,null,112985,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of International Business,,2,English,1,,null,112985,78462,175000
+Commision for Academic Accrediation,7,Master's,8,8,2,Business,2,10,788,Master of International Relations,,2,,2,,null,94154,78462,175000
+Commission for Academic Accreditation,7,Master's,8,8,2,Business,2,10,788,Master of Management,,2,,1,,null,112985,78462,175000
+Commission for Academic Accreditation,7,Master's,8,8,2,Business,2,10,788,Master of Marketing,,2,,2,,null,112985,78462,175000
+Commission for Academic Accreditation (CAA); Chartered Institute of Procurement & Supply (CIPS),7,Master's,8,8,2,Business,2,10,788,Master of Science in Logistics,,2,English,1,,null,102480,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Strategic Human Resource Management,,2,English,1,,null,102480,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,2,Business,2,10,788,Master of Strategic Marketing,,2,English,1,,null,102480,78462,175000
+Commission for Academic Accreditation,7,Master's,8,8,2,Business,2,10,788,Master of Supply Chain Management,,2,,1,,null,112985,78462,175000
+,7,Master's,8,8,3,Education,3,2,788,Master of Educational studies,,2,English,2,,null,78462,78462,175000
+,7,Master's,8,8,6,Health and Medicine,6,4,788,Master of Nursing,,2,English,1,,null,94154,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,7,Humanities,7,5,788,Master of International Studies,,2,English,1,,null,89670,78462,175000
+,7,Master's,8,8,8,Information Technology,8,12,788,Master of Applied Cybersecurity,,2,,2,,null,112984,78462,175000
+,7,Master's,8,8,8,Information Technology,8,12,788,Master of Digital Transformation,,2,,1,,null,94154,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,8,Information Technology,8,12,788,Master of Information Technology Management,,2,English,1,,null,94154,78462,175000
+Commission for Academic Accreditation (CAA),7,Master's,8,8,10,Media and Design,10,1,788,Master of Media Design,,2,English,1,,null,94154,78462,175000
+,2,Bachelor's,7,7,2,Business,2,10,789,Bachelor of Business Administration,,4,,1,,null,161304,120000,161304
+CAA-MOE,2,Bachelor's,7,7,2,Business,2,10,789,Bachelor of Science in Business Administration,,4,English,1,,null,161304,120000,161304
+CAA-MOE,7,Master's,8,8,2,Business,2,10,789,Executive Master of Business Administration,,1,English,1,,null,88000,75000,88000
+"Commission of Academic Accreditation , Ministry of Education , United Arab Emirates",7,Master's,8,8,2,Business,2,10,789,Master of Business Administration,,1,,2,,null,85370,75000,88000
+"RIBA, CAA, WASC",2,Bachelor's,7,7,1,Architecture and Construction,1,9,152598,Bachelor of Architecture,,5,English,1,,null,311460,194400,311460
+"AACSB, EQUIS, CAA, WASC",2,Bachelor's,7,7,2,Business,2,10,152598,Bachelor of Business Administration,,4,English,2,,null,208980,194400,311460
+"ABET, CAA ,WASC",2,Bachelor's,7,7,8,Information Technology,8,12,152598,Bachelor of Science in Information Technology,,4,English,1,,null,244320,194400,311460
+"CAA, WASC",2,Bachelor's,7,7,10,Media and Design,10,1,152598,Bachelor of Arts in Mass Communication,,4,English,1,,null,194400,194400,311460
+"CAA, WASC",2,Bachelor's,7,7,10,Media and Design,10,1,152598,Bachelor of Science in Interior Design,,4,English,2,,null,251460,194400,311460
+"AACSB, EQUIS, CAA, WASC",4,Doctorate,9,9,2,Business,2,10,152598,Doctorate of Business Administration,,4,English,1,,null,304920,225000,304920
+CAA,4,Doctorate,9,9,9,Law,9,7,152598,PhD in Law,,3,,1,,null,225000,225000,304920
+"AACSB, EQUIS, CAA, WASC",7,Master's,8,8,2,Business,2,10,152598,Executive Master of Business Administration,,2,English,2,,null,141120,66000,141120
+"AACSB, EQUIS, CAA, WASC",7,Master's,8,8,2,Business,2,10,152598,Master of Business Administration,,2,English,1,,null,88200,66000,141120
+"CAA, WASC",7,Master's,8,8,2,Business,2,10,152598,Master of Project Management,,2,English,1,,null,88200,66000,141120
+"AACSB, EQUIS, CAA, WASC",7,Master's,8,8,2,Business,2,10,152598,Master of Strategic Leadership,,2,English,1,,null,110010,66000,141120
+"CAA, WASC",7,Master's,8,8,3,Education,3,2,152598,Master of Education in Educational Leadership,,2,English,1,,null,97020,66000,141120
+"CAA, WASC",7,Master's,8,8,3,Education,3,2,152598,Master of Science in Special Education,,2,English,2,,null,97020,66000,141120
+"CAA, WASC",7,Master's,8,8,4,Engineering,4,8,152598,Master of Engineering Management,,2,English,1,,null,88200,66000,141120
+CAA,7,Master's,8,8,5,Foundation,5,11,152598,Master of Education in Educational Technologies and AI,,2,,1,,null,97020,66000,141120
+CAA,7,Master's,8,8,8,Information Technology,8,12,152598, MASTER OF SCIENCE IN  ARTIFICIAL INTELLIGENCE,,2,,2,,null,97500,66000,141120
+"CAA, WASC",7,Master's,8,8,8,Information Technology,8,12,152598,Master of Science in Information Technology,,2,English,1,,null,85050,66000,141120
+"CAA, WASC",7,Master's,8,8,9,Law,9,7,152598,Master of Private Law,,2,English,1,,null,98010,66000,141120
+"CAA, WASC",7,Master's,8,8,9,Law,9,7,152598,Master of Public Law,,2,English,1,,null,98010,66000,141120
+CAA,7,Master's,8,8,10,Media and Design,10,1,152598,Master of Arts in Digital Communication and Technology,,2,,2,,null,97020,66000,141120
+"CAA ,WASC",9,Postgraduate Diploma,3,3,3,Education,3,2,152598,Post Graduate Diploma in Teaching,,1,English,1,,null,25200,25200,25200
+,2,Bachelor's,7,7,10,Media and Design,10,1,503190,Bachelor in Fashion Design & Accessories,,3,,1,,null,282900,267000,282900
+,2,Bachelor's,7,7,10,Media and Design,10,1,503190,Bachelor in Interior Design,,3,,1,,null,267000,267000,282900
+,2,Bachelor's,7,7,10,Media and Design,10,1,503190,Bachelor in Product Design,,3,,1,,null,267000,267000,282900
+,2,Bachelor's,7,7,10,Media and Design,10,1,503190,Bachelor in Visual Design,,3,,1,,null,267000,267000,282900
+,2,Bachelor's,7,7,10,Media and Design,10,1,503190,Bachelor of Arts in Fashion Management Program with Concentrations in Digital Communication and Media,,3,,1,,null,282900,267000,282900
+,2,Bachelor's,7,7,10,Media and Design,10,1,503190,Bachelor of Arts in Fashion Management Program with Concentrations in Fragrances and Cosmetics,,3,,1,,null,282900,267000,282900
+,2,Bachelor's,7,7,10,Media and Design,10,1,503190,Bachelor of Arts in Fashion Styling and Creative Direction,,3,,1,,null,282900,267000,282900
+,5,Foundation,1,1,5,Foundation,5,11,503190,Foundation in Fashion,,1,,1,,null,61250,61250,61250
+,5,Foundation,1,1,10,Media and Design,10,1,503190,Foundation in Design,,1,,1,,null,61250,61250,61250
+,7,Master's,8,8,10,Media and Design,10,1,503190,Master of Arts in Fashion and Luxury Brand Management,,1,,1,,null,123000,112000,123000
+,7,Master's,8,8,10,Media and Design,10,1,503190,Master of Arts in Interior Design,,1,,1,,null,112000,112000,123000
+CAA,7,Master's,8,8,2,Business,2,10,502936,Executive Master in Big Data and Business Analytics (MoE),,1,,2,,null,250000,232000,250000
+,2,Bachelor's,7,7,1,Architecture and Construction,1,9,502169,Bachelor of Science (Honours) in Architecture,,3,,1,BA (Hons) Architecture,null,214830,181755,297750
+,2,Bachelor's,7,7,2,Business,2,10,502169,Bachelor of Arts (Honours) Advertising and Marketing Communication,,3,,1,Bachelor of Arts (Honours) Advertising and Marketing Communication,null,181755,181755,297750
+,2,Bachelor's,7,7,2,Business,2,10,502169,Bachelor of Arts (Honours) in Business Management,,3,,1,BA (Hons) Business and Management,null,181755,181755,297750
+,2,Bachelor's,7,7,2,Business,2,10,502169,Bachelor of Science (Honours) Economics,,3,,1,Bachelor of Science (Honours) Economics,null,181755,181755,297750
+,2,Bachelor's,7,7,2,Business,2,10,502169,Bachelor of Science (Honours) Fashion Business,,3,,1,Bachelor of Science (Honours) Fashion Business,null,181755,181755,297750
+,2,Bachelor's,7,7,2,Business,2,10,502169,Bachelor of Science (Honours) Finance and Investment,,3,,1,Bachelor of Science (Honours) Finance and Investment,null,181755,181755,297750
+,2,Bachelor's,7,7,2,Business,2,10,502169,Bachelor of Science (Honours) in Accounting and Finance,,3,,1,BA (Hons) Accounting and Finance,null,181755,181755,297750
+,2,Bachelor's,7,7,4,Engineering,4,8,502169,Bachelor of Engineering (Honours) in Mechanical Engineering,,3,,1,BEng (Hons) Mechanical Engineering,null,214830,181755,297750
+,2,Bachelor's,7,7,4,Engineering,4,8,502169,Bachelor of Science (Honours) Software Engineering,,3,,1,Bachelor of Science (Honours) Software Engineering,null,214830,181755,297750
+,2,Bachelor's,7,7,6,Health and Medicine,6,4,502169,Bachelor of Science (Honours) in Biomedical Science,,3,,1,achelor of Science (Honours) in Biomedical Science,null,297750,181755,297750
+,2,Bachelor's,7,7,7,Humanities,7,5,502169,Bachelor of Arts (Honours) in Interior Design,,3,,1,BA (Hons) Interior Design,null,214830,181755,297750
+,2,Bachelor's,7,7,7,Humanities,7,5,502169,Bachelor of Science (Honours) in Psychology,,3,,1,BSc (Hons) Psychology,null,214830,181755,297750
+,2,Bachelor's,7,7,7,Humanities,7,5,502169,Bachelor of Science (Honours) Psychology with Criminology,,3,,1,Bachelor of Science (Honours) Psychology with Criminology,null,214830,181755,297750
+,2,Bachelor's,7,7,7,Humanities,7,5,502169,Bachelor of Science (Honours) Psychology with Health and Wellbeing in Society,,3,,1,Bachelor of Science (Honours) Psychology with Health and Wellbeing in Society,null,214830,181755,297750
+,2,Bachelor's,7,7,8,Information Technology,8,12,502169,Bachelor of Science (Honours) Computer Science,,3,,1,Bachelor of Science (Honours) Computer Science,null,214830,181755,297750
+,2,Bachelor's,7,7,8,Information Technology,8,12,502169,Bachelor of Science (Honours) in Cyber Security,,3,,1,BSc (Hons) Cyber Security,null,214830,181755,297750
+,2,Bachelor's,7,7,9,Law,9,7,502169,Bachelor of Laws (Honours),,3,,1,LLB,null,214830,181755,297750
+,2,Bachelor's,7,7,10,Media and Design,10,1,502169,Bachelor of Arts (Honours) in Fashion Communication and Styling ,,3,,1,,null,214950,181755,297750
+,5,Foundation,1,1,5,Foundation,5,11,502169,De Montfort University Dubai International Year Zero Foundation,,1,,1,,null,44250,44250,71650
+,5,Foundation,1,1,5,Foundation,5,11,502169,De Montfort University Dubai International Year Zero Foundation in Science,,1,,1,,null,71650,44250,71650
+,7,Master's,8,8,1,Architecture and Construction,1,9,502169,Master of Science Architecture and Sustainability,,1,,1,Master of Science Architecture and Sustainability,null,89250,75000,99225
+,7,Master's,8,8,2,Business,2,10,502169,Master of Arts in Fashion Management and Marketing,,1,,1,MA Fashion Management & Marketing,null,89250,75000,99225
+,7,Master's,8,8,2,Business,2,10,502169,Master of Arts in Human Resource Management,,1,,1,MSc Human Resources,null,89250,75000,99225
+,7,Master's,8,8,2,Business,2,10,502169,Master of Business Administration (Global),,1,,1,MBA Master of Business Administration (Global),null,99225,75000,99225
+,7,Master's,8,8,2,Business,2,10,502169,Master of Science in International Business Management,,1,,1,MSc International Business and Management,null,89250,75000,99225
+,7,Master's,8,8,2,Business,2,10,502169,Master of Science in Marketing Management,,1,,1,MSc Strategic & Digital Marketing,null,89250,75000,99225
+,7,Master's,8,8,2,Business,2,10,502169,Master of Science in Project Management,,1,,1,MSc Project Management,null,89250,75000,99225
+,7,Master's,8,8,2,Business,2,10,502169,Master of Science/Master of Arts Design Innovation and Management,,1,,1,Master of Science/Master of Arts Design Innovation and Management,null,89250,75000,99225
+,7,Master's,8,8,4,Engineering,4,8,502169,Master of Science Engineering Management,,1,,1,Master of Science Engineering Management,null,89250,75000,99225
+,7,Master's,8,8,6,Health and Medicine,6,4,502169,Master of Science Mental Health and Wellbeing,,1,,1,Master of Science Mental Health and Wellbeing,null,89250,75000,99225
+,7,Master's,8,8,7,Humanities,7,5,502169,Master of Science in Energy and Sustainable Development,,1,,1,MSc Energy & Sustainable Development,null,89250,75000,99225
+,7,Master's,8,8,8,Information Technology,8,12,502169,Master of Science in Artificial Intelligence,,1,,1,MSc Artificial Intelligence,null,89250,75000,99225
+,7,Master's,8,8,8,Information Technology,8,12,502169,Master of Science in Data Analytics,,1,,1,MSc Data Analytics,null,89250,75000,99225
+,7,Master's,8,8,9,Law,9,7,502169,Master of Laws International Commercial Law and Practice,,1,,1,Master of Laws International Commercial Law and Practice,null,89250,75000,99225
+AACSB; CAA,2,Bachelor's,7,7,2,Business,2,10,790,Bachelor of Science in Finance,,4,English,1,,null,272000,236000,272000
+AACSB; CAA,2,Bachelor's,7,7,2,Business,2,10,790,Bachelor of Science in Global Business Management,,4,English,1,,null,272000,236000,272000
+AACSB; CAA,2,Bachelor's,7,7,2,Business,2,10,790,Bachelor of Science in Marketing,,4,English,1,,null,272000,236000,272000
+ABET; CAA,2,Bachelor's,7,7,4,Engineering,4,8,790,Bachelor of Science in Electrical Engineering,,5,English,1,,null,272000,236000,272000
+ABET; CAA,2,Bachelor's,7,7,4,Engineering,4,8,790,Bachelor of Science in Industrial Engineering,,5,English,1,,null,272000,236000,272000
+ABET; CAA,2,Bachelor's,7,7,4,Engineering,4,8,790,Bachelor of Science in Mechanical Engineering,,5,English,1,,null,272000,236000,272000
+CAA,2,Bachelor's,7,7,7,Humanities,7,5,790,Bachelor of Science in Psychology,,4,,1,,null,272000,236000,272000
+CAA ,2,Bachelor's,7,7,8,Information Technology,8,12,790,Bachelor of Science in Computing and Information Technologies,,4,English,1,,null,272000,236000,272000
+CAA,2,Bachelor's,7,7,8,Information Technology,8,12,790,Bachelor of Science in Cybersecurity,,4,English,1,,null,272000,236000,272000
+CAA,2,Bachelor's,7,7,10,Media and Design,10,1,790,Bachelor of Fine Arts in New Media Design,,4,,2,,null,272000,236000,272000
+CAA,7,Master's,8,8,2,Business,2,10,790,Master of Business Administration,,2,English,1,,null,165620,101400,165620
+CAA,7,Master's,8,8,2,Business,2,10,790,Master of Science in Finance,,2,English,1,,null,101400,101400,165620
+CAA,7,Master's,8,8,2,Business,2,10,790,Master of Science in Organizational Leadership and Innovation,,2,English,1,,null,117150,101400,165620
+,7,Master's,8,8,2,Business,2,10,790,Master of Science in Professional Studies: Future Foresight and Planning,,2,,1,Master of Professional Studies: Future Foresight and Planning,null,128700,101400,165620
+CAA,7,Master's,8,8,4,Engineering,4,8,790,Master of Science in Electrical Engineering,,2,English,1,,null,117000,101400,165620
+CAA ,7,Master's,8,8,4,Engineering,4,8,790,Master of Science in Engineering Management,,2,English,1,,null,129000,101400,165620
+CAA,7,Master's,8,8,4,Engineering,4,8,790,Master of Science in Mechanical Engineering,,2,,1,,null,117000,101400,165620
+CAA,7,Master's,8,8,8,Information Technology,8,12,790,Master of Science in Cybersecurity,,2,,2,,null,117000,101400,165620
+CAA,7,Master's,8,8,8,Information Technology,8,12,790,Master of Science in Professional Studies- Data Analytics,,2,English,1,,null,128700,101400,165620
+CAA,7,Master's,8,8,13,Undeclared,13,13,790,Master of Science in Professional Studies: Smart Cities,,2,,1,,null,143550,101400,165620
+CAA,2,Bachelor's,7,7,8,Information Technology,8,12,791,Bachelor of Science in Data Science,,4,,1,,null,231840,231840,231840
+CAA,2,Bachelor's,7,7,9,Law,9,7,791,Bachelor of Law,,4,Arabic,1,,null,231840,231840,231840
+CAA,7,Master's,8,8,7,Humanities,7,5,791,Master in Translation ,,2,,2,,null,110250,105000,110250
+CAA,7,Master's,8,8,9,Law,9,7,791,LLM in Business Law,,1,,1,,null,105000,105000,110250
+AMBA/CAA/EQUIS/AACSB,7,Master's,8,8,2,Business,2,10,500886,Master of Business Administration,,2,,1,,null,149000,149000,149000
+,7,Master's,8,8,2,Business,2,10,504481,Master in International Management - Major in Fashion and Luxury Business,,1,,1,Master in International Management - Major in Fashion and Luxury Busines,null,94,94,94380
+,7,Master's,8,8,2,Business,2,10,504481,Master in International Management - Major in Tourism management,,1,,1,Master in International Management - Major in Tourism management,null,94380,94,94380
+,7,Master's,8,8,2,Business,2,10,504481,Master of Management in Creative and Cultural Industries - Major in Sport management,,1,,1,Master of Management in Creative and Cultural Industries - Major in Sport management,null,94380,94,94380
+,2,Bachelor's,7,7,2,Business,2,10,503073,Bachelor of Science in Business & Management Studies,,3,,1,,null,152460,152460,160020
+,2,Bachelor's,7,7,2,Business,2,10,503073,Bachelor of Science Sport & Event Management,,3,,1,BSc Sport & Event Management,null,160020,152460,160020
+,2,Bachelor's,7,7,4,Engineering,4,8,503073,Bachelor of Science Software Engineering ,,3,,1,BSc Software Engineering,null,160020,152460,160020
+,2,Bachelor's,7,7,8,Information Technology,8,12,503073,Bachelor of Science in Digital Business & Data Science,,3,,1,,null,152460,152460,160020
+,2,Bachelor's,7,7,10,Media and Design,10,1,503073,Bachelor of Arts Design & Management Studies ,,3,,1,BA Design & Management Studies,null,160020,152460,160020
+,7,Master's,8,8,2,Business,2,10,503073,Master in Business Administration,,2,,1,,null,77700,77060,91875
+,7,Master's,8,8,2,Business,2,10,503073,Master of Science International Business Management ,,2,,1,MSc. International Business Management,null,77060,77060,91875
+,7,Master's,8,8,8,Information Technology,8,12,503073,Master of Science in Data Science,,2,,1,,null,91875,77060,91875
+,7,Master's,8,8,8,Information Technology,8,12,503073,Master of Science in Software Engineering,,2,,1,,null,91875,77060,91875
+,7,Master's,8,8,10,Media and Design,10,1,503073,Master of Arts in Innovation Design Management,,2,,1,,null,91875,77060,91875
+,7,Master's,8,8,10,Media and Design,10,1,503073,Master of Arts in Visual & Experience Design,,2,,1,,null,91875,77060,91875
+Ministry of Education,2,Bachelor's,7,7,10,Media and Design,10,1,152355,Bachelor of Design,,4,English,1,,null,411600,411600,411600
+,2,Bachelor's,7,7,2,Business,2,10,505383,Bachelor of science in Finance,,4,,1,,null,248000,0,248000
+CAA,2,Bachelor's,7,7,2,Business,2,10,505383,Bachelor of science in Marketing,,4,,1,,null,248000,0,248000
+N/A,2,Bachelor's,7,7,12,Tourism and Hospitality,12,3,505383,Bachelor of Hospitality and Tourism Management,,4,,1,,null,0,0,248000
+,7,Master's,8,8,2,Business,2,10,505383,Master of science in Corporate Finance,,2,,1,,null,160000,160000,160000
+,7,Master's,8,8,2,Business,2,10,505383,Master of science in Digital Business,,2,,1,,null,160000,160000,160000
+CAA,7,Master's,8,8,3,Education,3,2,505383,Master of Education in Artificial Intelligence,,2,,2,,null,160000,160000,160000
+CAA,7,Master's,8,8,6,Health and Medicine,6,4,505383,Master of Science in Public Health Management,,2,,1,,null,160000,160000,160000
+"AACSB, EQUIS, CEFDG, HCERES",2,Bachelor's,7,7,2,Business,2,10,505520,Global Bachelor in Business Administration,,4,,1,Global Bachelor in Business Administration,null,226700,226700,226700
+"AACSB, EQUIS, CEFDG, HCERES",7,Master's,8,8,2,Business,2,10,505520,Master in Management,,2,,1,Master in Management,null,137636,137636,250000
+"AACSB, EQUIS, CEFDG, HCERES",7,Master's,8,8,2,Business,2,10,505520,Master of Science in Global Luxury and Management,,2,,1,Master of Science in Global Luxury and Management,null,190260,137636,250000
+"AACSB, EQUIS, CEFDG, HCERES",7,Master's,8,8,2,Business,2,10,505520,Master of Science in Global Supply Chain Management and Procurement,,2,,1,Master of Science in Global Supply Chain Management and Procurement,null,170000,137636,250000
+"AACSB, EQUIS, CEFDG, HCERES",7,Master's,8,8,2,Business,2,10,505520,Master of Science in International Business,,2,,1,Master of Science in International Business,null,141685,137636,250000
+"AACSB, EQUIS, CEFDG, HCERES",7,Master's,8,8,2,Business,2,10,505520,Master of Science in Strategic Management and Consulting,,2,,1,Master of Science in Strategic Management and Consulting,null,170000,137636,250000
+"AACSB, EQUIS, CEFDG, HCERES",7,Master's,8,8,2,Business,2,10,505520,Master of Science in Sustainable Finance and Fintech,,1,,1,Master of Science in Sustainable Finance and Fintech,null,250000,137636,250000
+EQUIS,7,Master's,8,8,2,Business,2,10,506161,Master of Business Administration,,1,,1,,null,294000,294000,294000
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524, BACHELOR OF BUSINESS ADMINISTRATION  (HONORS) - MARKETING ,,4,,2,,null,168000,126000,321860
+CAA,2,Bachelor's,7,7,2,Business,2,10,505524,Bachelor of Business Administration,,4,,1,,null,168000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF BUSINESS ADMINISTRATION  (HONORS) - HUMAN RESOURCE MANAGEMENT ,,4,,1,,null,168000,126000,321860
+CAA,2,Bachelor's,7,7,2,Business,2,10,505524,Bachelor of Business Administration - Accounting and Finance,,4,,1,,null,168000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF BUSINESS ADMINISTRATION - FINANCE  ,,3,,2,,null,126000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF BUSINESS ADMINISTRATION - HUMAN RESOURCE MANAGEMENT,,3,,1,,null,126000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF BUSINESS ADMINISTRATION - LOGISTICS AND SUPPLY CHAIN MANAGEMENT,,3,,2,,null,126000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF BUSINESS ADMINISTRATION - MARKETING,,3,,1,,null,126000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF BUSINESS ADMINISTRATION (DUAL DEGREE),,4,,2,,null,321860,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF BUSINESS ADMINISTRATION (HONORS) - FINANCE,,4,,1,,null,168000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF BUSINESS ADMINISTRATION (HONORS) - LOGISTICS AND SUPPLY CHAIN MANAGEMENT,,4,,2,,null,168000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF COMMERCE,,3,,1,,null,126000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,2,Business,2,10,505524,BACHELOR OF COMMERCE (HONORS),,4,,1,,null,168000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,7,Humanities,7,5,505524,BACHELOR OF SCIENCE IN PSYCHOLOGY,,3,,2,,null,126000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,7,Humanities,7,5,505524,BACHELOR OF SCIENCE IN PSYCHOLOGY (HONORS),,4,,1,,null,168000,126000,321860
+CAA,2,Bachelor's,7,7,8,Information Technology,8,12,505524,Bachelor of Computer Applications - Artificial Intelligence and Machine Learning,,4,,1,,null,168000,126000,321860
+CAA,2,Bachelor's,7,7,8,Information Technology,8,12,505524,Bachelor of Computer Applications - Cloud Computing,,4,,1,,null,168000,126000,321860
+CAA,2,Bachelor's,7,7,8,Information Technology,8,12,505524,Bachelor of Computer Applications - Data Science and Data Analytics,,4,,1,,null,168000,126000,321860
+Commission for Academic Accreditation,2,Bachelor's,7,7,8,Information Technology,8,12,505524,BACHELOR OF TECHNOLOGY IN COMPUTER ENGINEERING,,4,,2,,null,214200,126000,321860
+CAA,2,Bachelor's,7,7,10,Media and Design,10,1,505524,Bachelor of Arts in Media and Communication – Digital Marketing and Advertising,,4,,1,,null,168000,126000,321860
+CAA,2,Bachelor's,7,7,10,Media and Design,10,1,505524,Bachelor of Arts in Media and Communication – Public Relations and Corporate Communication,,4,,1,,null,168000,126000,321860
+CAA,7,Master's,8,8,2,Business,2,10,505524,Master of Business Administration,,2,,1,,null,90000,90000,90000
+,2,Bachelor's,7,7,2,Business,2,10,953,Bachelor of Arts (Honours) - Business with Accounting and Finance ,,3,,1,,null,150000,52500,255000
+,2,Bachelor's,7,7,2,Business,2,10,953,Bachelor of Arts (Honours) Applied Business (Top-up),,1,English,2,,null,52500,52500,255000
+,2,Bachelor's,7,7,2,Business,2,10,953,Bachelor of Arts (Honours) Business with Human Resource Management,,3,,1,Bachelor of Arts (Honours) - Business with Human Resource Management,null,150000,52500,255000
+,2,Bachelor's,7,7,2,Business,2,10,953,Bachelor of Arts (Honours) in Business Administration,,3,,1,,null,150000,52500,255000
+,2,Bachelor's,7,7,2,Business,2,10,953,Bachelor of Arts (Honours) in Business with Marketing,,3,,2,Bachelor of Arts (Honours) in Business with Marketing,null,150000,52500,255000
+,2,Bachelor's,7,7,2,Business,2,10,953,Bachelor of Science (Honours) Air Transport Management,,3,English,2,,null,173500,52500,255000
+,2,Bachelor's,7,7,2,Business,2,10,953,Bachelor of Science (Honours) Global Logistics and Supply Chain Management,,3,,1,Bachelor of Science (Honours) Global Logistics & Supply Chain Management,null,150000,52500,255000
+,2,Bachelor's,7,7,2,Business,2,10,953,Bachelor of Science (Honours) in Air Transport Management (Top Up),,1,,1,Bachelor of Science (Honours) in Air Transport Management (Top Up),null,73500,52500,255000
+Royal Aeronautical Society ,2,Bachelor's,7,7,4,Engineering,4,8,953,Bachelor of Engineering (Honours) Aerospace Technology,,3,English,1,,null,189000,52500,255000
+Royal Aeronautical Society ,2,Bachelor's,7,7,4,Engineering,4,8,953,Bachelor of Engineering (Honours) Aerospace Technology (Top Up),,1,,1,Bachelor of Engineering (Honours) Aerospace Technology (Top Up),null,63000,52500,255000
+Royal Aeronautical Society ,2,Bachelor's,7,7,4,Engineering,4,8,953,Bachelor of Engineering (Honours) Aircraft Maintenance,,2,English,1,,null,94500,52500,255000
+,2,Bachelor's,7,7,4,Engineering,4,8,953,Bachelor of Engineering (Honours) Aircraft Maintenance Studies,,1,,1,Bachelor of Engineering Aircraft Maintenance Studies,null,76860,52500,255000
+Royal Aeronautical Society ,2,Bachelor's,7,7,4,Engineering,4,8,953,Bachelor of Engineering (Honours) Avionics Technology,,3,English,2,,null,189000,52500,255000
+Royal Aeronautical Society ,2,Bachelor's,7,7,4,Engineering,4,8,953,Bachelor of Engineering (Honours) Avionics Technology (Top-up),,1,,1,Bachelor of Engineering (Honours) Avionics Technology (Top-up),null,63000,52500,255000
+Royal Aeronautical Society ,2,Bachelor's,7,7,4,Engineering,4,8,953,Bachelor of Engineering (Honours) in Applied Mechanical Engineering ,,3,,1,,null,189000,52500,255000
+Royal Aeronautical Society ,2,Bachelor's,7,7,4,Engineering,4,8,953,Bachelor of Engineering (Honours) in Applied Mechanical Engineering (Top-up),,1,,2,Bachelor of Engineering (Honours) in Applied Mechanical Engineering (Top-up),null,63000,52500,255000
+,2,Bachelor's,7,7,8,Information Technology,8,12,953,Bachelor of Science (Honours) in Computer Science with Artificial Intelligence,,3,,1,Bachelor of Science (Honours) in Computer Science with Artificial Intelligence,null,230580,52500,255000
+,2,Bachelor's,7,7,8,Information Technology,8,12,953,Bachelor of Science (Honours) in Data Science,,3,,1,Bachelor of Science (Honours) in Data Science,null,230580,52500,255000
+,3,Diploma,5,5,2,Business,2,10,953,Extended Diploma Aviation Operations ,,2,English,1,,null,100000,0,160000
+Pearson,3,Diploma,5,5,2,Business,2,10,953,Extended Diploma in Business,,2,English,1,,null,100000,0,160000
+Pearson,3,Diploma,5,5,4,Engineering,4,8,953,Extended Diploma in Aeronautical Engineering,,2,English,1,,null,100000,0,160000
+,4,Doctorate,9,9,2,Business,2,10,953,Doctor of Philosophy (PhD) in Management,,4,English,1,,null,304500,304500,304500
+,4,Doctorate,9,9,11,Natural and Physical Sciences,11,6,953,Doctor of Philosophy (PhD) in Mathematics,,4,English,1,,null,304500,304500,304500
+,6,Higher Diploma,6,6,2,Business,2,10,953,Higher Diploma in Aviation Science,,2,English,1,,null,565000,0,595000
+Pearson,6,Higher Diploma,6,6,2,Business,2,10,953,Higher National Diploma in Business (Management),,2,English,1,,null,100000,0,595000
+,6,Higher Diploma,6,6,2,Business,2,10,953,Higher National Diploma in International Travel and Tourism Management,,2,,2,Higher National Diploma in International Travel and Tourism Management,null,100000,0,595000
+Pearson,6,Higher Diploma,6,6,4,Engineering,4,8,953,Higher Diploma in Aircraft Maintenance Engineering,,3,English,1,,null,209475,0,595000
+,7,Master's,8,8,2,Business,2,10,953,Master of Business Administration in Aviation Management (Executive) ,,1,,1,,null,120000,70000,140000
+,2,Bachelor's,7,7,1,Architecture and Construction,1,9,152122,Bachelor Of Applied Science (Architectural Science),,3,,1,Bachelor Of Applied Science (Architectural Science),null,170000,162000,243600
+,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Business Administration,,3,,1,Bachelor of Business Administration,null,162000,162000,243600
+,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Commerce (Accounting and Finance),,3,,1,,null,162000,162000,243600
+AACSB,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Commerce (Accounting),,3,English,1,Bachelor of Commerce (Accounting),null,162000,162000,243600
+,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Commerce (Finance and International Business) ,,3,,1,Bachelor of Commerce (Finance and Marketing),null,170000,162000,243600
+,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Commerce (Finance and Marketing),,3,,1,Bachelor of Commerce (Finance and Marketing),null,170000,162000,243600
+AACSB,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Commerce (Finance),,3,English,1,Bachelor of Commerce (Finance),null,162000,162000,243600
+,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Commerce (International Business and Marketing),,3,,1,Bachelor of Commerce (International Business and Marketing),null,170000,162000,243600
+AACSB,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Commerce (International Business),,3,English,1,Bachelor of Commerce (International Business),null,162000,162000,243600
+AACSB,2,Bachelor's,7,7,2,Business,2,10,152122,Bachelor of Commerce (Marketing),,3,English,1,Bachelor of Commerce (Marketing),null,162000,162000,243600
+Engineers Australia,2,Bachelor's,7,7,4,Engineering,4,8,152122,Bachelor of Engineering (Honours) Mechanical Engineering,,4,English,1,,null,232000,162000,243600
+,2,Bachelor's,7,7,7,Humanities,7,5,152122,Bachelor of Science (Psychological Science),,3,,1,Bachelor of Psychology,null,170100,162000,243600
+,2,Bachelor's,7,7,8,Information Technology,8,12,152122,Bachelor of Science (Cyber Security),,3,English,1,Bachelor of Science (Computing),null,162000,162000,243600
+,2,Bachelor's,7,7,8,Information Technology,8,12,152122,Bachelor of Science (Information Technology),,3,English,1,Bachelor of Science (Computing),null,162000,162000,243600
+,2,Bachelor's,7,7,10,Media and Design,10,1,152122,Bachelor of Communications,,3,English,1,Bachelor of Arts (Mass Communication),null,162000,162000,243600
+,2,Bachelor's,7,7,10,Media and Design,10,1,152122,Bachelor of Design (Animation and Game Design),,3,,1,Bachelor of Design (Animation and Game Design),null,170100,162000,243600
+,2,Bachelor's,7,7,10,Media and Design,10,1,152122,Bachelor of Design (Digital Experience and Interaction Design),,3,,1,Bachelor of Design (Digital Experience and Interaction Design),null,170100,162000,243600
+,2,Bachelor's,7,7,10,Media and Design,10,1,152122,Bachelor of Design (Graphic Design),,3,,1,Bachelor of Design (Graphic Design),null,170100,162000,243600
+,2,Bachelor's,7,7,10,Media and Design,10,1,152122,Bachelor of Interior Design,,3,,2,BACHELOR OF APPLIED SCIENCE (INTERIOR ARCHITECTURE),null,220500,162000,243600
+,4,Doctorate,9,9,2,Business,2,10,152122,Doctor of Philosophy,,4,,1,Doctor of Philosophy,null,630000,630000,630000
+,5,Foundation,1,1,5,Foundation,5,11,152122,Curtin Foundation Program,,1,English,1,Curtin Foundation Program,null,41400,41400,41400
+,7,Master's,8,8,2,Business,2,10,152122,Master of Business Administration in International Business,,1,,2,,null,115500,38500,115500
+,7,Master's,8,8,2,Business,2,10,152122,Master of Engineering Management,,1,,1,Master of Engineering Management,null,91350,38500,115500
+,7,Master's,8,8,6,Health and Medicine,6,4,152122,Graduate Certificate in Business Fundamentals,,1,,1,Graduate Certificate in Business Fundamentals,null,38500,38500,115500
+,7,Master's,8,8,6,Health and Medicine,6,4,152122,Master of Artificial Intelligence,,1,,1,Master of Artificial Intelligence,null,84000,38500,115500
+,7,Master's,8,8,6,Health and Medicine,6,4,152122,Master of Cyber Security,,1,,1,Master of Cyber Security,null,84000,38500,115500
+4,1,Associate,4,4,2,Business,2,10,506554,Master of Science in Business Intelligence ,,2,,2,,null,105000,105000,105000
+,2,Bachelor's,7,7,2,Business,2,10,506554,Bachelor of Business Administration – Accounting,,4,,2,,null,40000,35200,264455
+8,2,Bachelor's,7,7,2,Business,2,10,506554,Bachelor of Business Administration – Business Management ,,4,,2,,null,223824,35200,264455
+8,2,Bachelor's,7,7,2,Business,2,10,506554,Bachelor of Business Administration – Hospital and Healthcare Management,,4,,2,,null,55956,35200,264455
+8,2,Bachelor's,7,7,2,Business,2,10,506554,Bachelor of Business Administration – Human Resource Management,,4,,2,,null,55956,35200,264455
+8,2,Bachelor's,7,7,2,Business,2,10,506554,Bachelor of Business Administration – Insurance and Risk Management,,4,,1,,null,55956,35200,264455
+8,2,Bachelor's,7,7,2,Business,2,10,506554,Bachelor of Business Administration – Logistics and Supply Chain Management,,4,,2,,null,57226,35200,264455
+,2,Bachelor's,7,7,2,Business,2,10,506554,Bachelor of Public Relations,,4,,2,,null,239136,35200,264455
+,2,Bachelor's,7,7,3,Education,3,2,506554,Bachelor of Education Special Education,,4,,2,,null,264455,35200,264455
+,2,Bachelor's,7,7,4,Engineering,4,8,506554,Bachelor of Science in Cybersecurity Engineering ,,4,,2,,null,35200,35200,264455
+,2,Bachelor's,7,7,4,Engineering,4,8,506554,Bachelor of Science in Mechatronics Engineering,,4,,2,,null,41200,35200,264455
+,2,Bachelor's,7,7,6,Health and Medicine,6,4,506554,Bachelor of Science in Nursing,,4,,1,,null,252000,35200,264455
+,2,Bachelor's,7,7,6,Health and Medicine,6,4,506554,Bachelor of Science in Physiotherapy ,,4,,2,,null,254000,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Media and Mass Communication – International Relations,,4,,2,,null,222626,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Media and Mass Communication - Media Sales,,2,,2,,null,206000,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Media and Mass Communication – Public Relations,,4,,2,,null,222626,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Media and Mass Communication – Radio and Television,,4,,1,,null,222626,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Media and Mass Communication -Integrated Marketing Communication ,,4,,1,,null,222626,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Security and Strategic Studies – Crisis Management,,4,,2,,null,260097,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Security and Strategic Studies – Disaster Management,,4,,1,,null,260097,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Security and Strategic Studies – Emergency Management,,4,,1,,null,260097,35200,264455
+,2,Bachelor's,7,7,7,Humanities,7,5,506554,Bachelor of Arts in Security and Strategic Studies – Risk Management,,4,,1,,null,260097,35200,264455
+,2,Bachelor's,7,7,8,Information Technology,8,12,506554,Bachelor of Science in Computer Science – Digital Forensics,,4,,1,,null,247281,35200,264455
+,2,Bachelor's,7,7,8,Information Technology,8,12,506554,Bachelor of Science in Computer Science – Network Security,,4,,2,,null,247281,35200,264455
+,2,Bachelor's,7,7,8,Information Technology,8,12,506554,Bachelor of Science in Digital Animation,,4,,2,,null,250321,35200,264455
+,2,Bachelor's,7,7,8,Information Technology,8,12,506554,Bachelor of Science in Graphic Design,,4,,2,,null,250321,35200,264455
+,2,Bachelor's,7,7,8,Information Technology,8,12,506554,Bachelor of Science in Information Technology Management,,4,,2,,null,247281,35200,264455
+,2,Bachelor's,7,7,8,Information Technology,8,12,506554,Bachelor of Science in Interior Design ,,4,,2,,null,250321,35200,264455
+,2,Bachelor's,7,7,9,Law,9,7,506554,Bachelor of Law,,4,,2,,null,241900,35200,264455
+,4,Doctorate,9,9,2,Business,2,10,506554,Doctorate in Business Administration,,4,,2,,null,252000,31500,252000
+,4,Doctorate,9,9,7,Humanities,7,5,506554,Doctor of Philosophy in Security and Global Studies,,4,,2,,null,31500,31500,252000
+4,7,Master's,8,8,2,Business,2,10,506554,Master of Business Administration,,2,,2,,null,104000,10505,3198525
+,7,Master's,8,8,2,Business,2,10,506554,Master's in Strategic Communication and Public Relations ,,4,,2,,null,222626,10505,3198525
+,7,Master's,8,8,3,Education,3,2,506554,Master of Education,,4,,1,,null,78000,10505,3198525
+,7,Master's,8,8,4,Engineering,4,8,506554,Master of Science in Artificial Intelligence & Data Science,,2,,2,,null,10505,10505,3198525
+,7,Master's,8,8,7,Humanities,7,5,506554,Master in Criminal Sciences,,2,,2,,null,132300,10505,3198525
+4,7,Master's,8,8,7,Humanities,7,5,506554,Master in Intellectual Property,,2,,1,,null,132300,10505,3198525
+,7,Master's,8,8,7,Humanities,7,5,506554,Master of Arts in Diplomacy,,2,,1,,null,126060,10505,3198525
+,7,Master's,8,8,7,Humanities,7,5,506554,Master of Arts in Security and Strategic Studies,,2,,2,,null,126060,10505,3198525
+,7,Master's,8,8,8,Information Technology,8,12,506554,Master in Security Studies and Information Analysis,,2,,1,,null,126060,10505,3198525
+,7,Master's,8,8,9,Law,9,7,506554,Master in Sports Law ,,2,,2,,null,126400,10505,3198525
+,7,Master's,8,8,13,Undeclared,13,13,506554,Master in Arbitration,,2,,2,,null,132300,10505,3198525
+,7,Master's,8,8,13,Undeclared,13,13,506554,Master in Knowledge Management,,4,,1,,null,10505,10505,3198525
+4,7,Master's,8,8,13,Undeclared,13,13,506554,Master of Sports Management - excluding bridging courses,,2,,1,,null,3198525,10505,3198525
+4,7,Master's,8,8,13,Undeclared,13,13,506554,Master of Sports Management (Equine Track),,2,,2,,null,55956,10505,3198525
+,9,Postgraduate Diploma,3,3,3,Education,3,2,506554,Postgraduate Diploma in Education,,4,,2,,null,60000,60000,60000
+,2,Bachelor's,7,7,2,Business,2,10,502970,Bachelor of Arts in Global Economy and Sustainability,,4,,1,Bachelor of Arts in Global Economy and Sustainability,null,176160,176160,176400
+,2,Bachelor's,7,7,2,Business,2,10,502970,Bachelor of Arts in Hotel and Restaurant Management,,4,,1,Bachelor of Arts in Hotel and Restaurant Management,null,176160,176160,176400
+,2,Bachelor's,7,7,2,Business,2,10,502970,Bachelor of Arts in Innovative Entrepreneurship,,4,,1,Bachelor of Arts in Innovative Entrepreneurship,null,176160,176160,176400
+state accreditation certificate,2,Bachelor's,7,7,8,Information Technology,8,12,502970,Bachelor of Science in Information Systems and Technologies (Full-Stack Development),,4,,1,Bachelor of Science in Information Systems and Technologies (Full-Stack Development),null,176400,176160,176400
+,7,Master's,8,8,2,Business,2,10,502970,Executive Master of Business Administration “Strategy and Leadership”,,2,,1,Executive Master of Business Administration “Strategy and Leadership”,null,88080,73400,88080
+,7,Master's,8,8,2,Business,2,10,502970,Master of Arts in Global Economy and Sustainability,,2,,1,Master of Arts in Global Economy and Sustainability,null,73400,73400,88080
+,7,Master's,8,8,2,Business,2,10,502970,Master of Arts in Hotel and Restaurant Management,,2,,1,Master of Arts in Hotel and Restaurant Management,null,73400,73400,88080
+state accreditation certificate,7,Master's,8,8,8,Information Technology,8,12,502970,Master of Science in Applied Informatics,,2,,1,Master of Science in Applied Informatics,null,73400,73400,88080
+NATIONAL ARCHITECTURAL ACCREDITING BOARD,2,Bachelor's,7,7,1,Architecture and Construction,1,9,1215,Bachelor of Architecture,,5,English,1,,null,510300,0,510300
+,2,Bachelor's,7,7,2,Business,2,10,1215,Bachelor of Business Administration - Artificial Intelligence in Business,,4,,2,,null,420120,0,510300
+International Assembly for Collegiate Business Education (IACBE),2,Bachelor's,7,7,2,Business,2,10,1215,Bachelor of Business Administration Accounting,,4,English,1,,null,420120,0,510300
+International Assembly for Collegiate Business Education (IACBE),2,Bachelor's,7,7,2,Business,2,10,1215,Bachelor of Business Administration Economics,,4,English,1,,null,420120,0,510300
+International Assembly for Collegiate Business Education (IACBE),2,Bachelor's,7,7,2,Business,2,10,1215,Bachelor of Business Administration Finance,,4,English,1,,null,420120,0,510300
+International Assembly for Collegiate Business Education (IACBE),2,Bachelor's,7,7,2,Business,2,10,1215,Bachelor of Business Administration General,,4,English,1,,null,420120,0,510300
+,2,Bachelor's,7,7,2,Business,2,10,1215,Bachelor of Business Administration in Advertising and Integrated Marketing Communications ,,4,English,1,,null,420120,0,510300
+International Assembly for Collegiate Business Education (IACBE),2,Bachelor's,7,7,2,Business,2,10,1215,Bachelor of Business Administration Management,,4,English,1,,null,420120,0,510300
+International Assembly for Collegiate Business Education (IACBE),2,Bachelor's,7,7,2,Business,2,10,1215,Bachelor of Business Administration Marketing,,4,English,1,,null,420120,0,510300
+Accreditation Board for Engineering and Technology,2,Bachelor's,7,7,4,Engineering,4,8,1215,Bachelor of Science in Civil Engineering,,4,English,1,,null,459270,0,510300
+Accreditation Board for Engineering and Technology,2,Bachelor's,7,7,4,Engineering,4,8,1215,Bachelor of Science in Computer Engineering,,4,English,1,,null,459270,0,510300
+Accreditation Board for Engineering and Technology,2,Bachelor's,7,7,4,Engineering,4,8,1215,Bachelor of Science in Electrical Engineering,,4,English,1,,null,459270,0,510300
+Accreditation Board for Engineering and Technology,2,Bachelor's,7,7,4,Engineering,4,8,1215,Bachelor of Science in Mechanical Engineering,,4,English,1,,null,459270,0,510300
+,2,Bachelor's,7,7,7,Humanities,7,5,1215,Bachelor of Arts in International Studies,,4,English,1,,null,420120,0,510300
+,2,Bachelor's,7,7,7,Humanities,7,5,1215,Bachelor of Arts in Psychology ,,4,English,2,,null,420120,0,510300
+,2,Bachelor's,7,7,7,Humanities,7,5,1215,General Studies,,1,English,1,,null,0,0,510300
+Accrediting Council on Education in Journalism and Mass Communications (ACEJMC),2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Communication & Information Studies Digital Production and Storytelling,,4,English,1,,null,420120,0,510300
+Accrediting Council on Education in Journalism and Mass Communications (ACEJMC),2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Communication & Information Studies Journalism,,4,English,1,,null,420120,0,510300
+Council for Interior Design Accreditation (CIDA),2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Fine Arts in Interior Design General,,4,English,1,,null,420120,0,510300
+CIDA (Council for Interior Design Accreditation),2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Fine Arts in Interior Design Hospitality Design,,4,,1,,null,420120,0,510300
+,2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Fine Arts in Visual Communication Advertising,,4,English,1,,null,420120,0,510300
+,2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Fine Arts in Visual Communication Digital Media,,4,English,1,,null,420120,0,510300
+,2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Fine Arts in Visual Communication Graphic Design,,4,English,1,,null,420120,0,510300
+,2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Fine Arts in Visual Communication Studio Art,,4,English,1,,null,420120,0,510300
+CAA,2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Science in Game Design and Development - GAME DESIGN,,4,,1,,null,420120,0,510300
+CAA,2,Bachelor's,7,7,10,Media and Design,10,1,1215,Bachelor of Science in Game Design and Development-Game Development ,,4,,2,,null,420120,0,510300
+,2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,1215,Bachelor of Science in Biology,,4,,1,,null,420120,0,510300
+,13,Certificate,13,13,13,Undeclared,13,13,1215,Auditing,,1,English,1,,null,0,0,0
+,13,Certificate,13,13,13,Undeclared,13,13,1215,Visiting students,,1,English,1,,null,0,0,0
+,3,Diploma,5,5,7,Humanities,7,5,1215,Certificate in Middle Eastern Studies,,1,English,1,,null,78624,78624,78624
+,5,Foundation,1,1,5,Foundation,5,11,1215,ESL-English language program,,1,English,1,,null,59850,45150,59850
+,5,Foundation,1,1,5,Foundation,5,11,1215,Foundation,,1,English,1,,null,45150,45150,59850
+,7,Master's,8,8,1,Architecture and Construction,1,9,1215,Master of Science in Construction Management,,2,English,1,,null,143550,0,171630
+,7,Master's,8,8,1,Architecture and Construction,1,9,1215,Master of Urban Design and Digital Environments,,2,,1,,null,143550,0,171630
+,7,Master's,8,8,2,Business,2,10,1215,Executive Master of Business Administration,,2,,2,,null,0,0,171630
+,7,Master's,8,8,2,Business,2,10,1215,Master of Arts in International Affairs,,2,,2,,null,143550,0,171630
+,7,Master's,8,8,2,Business,2,10,1215,Master of Arts in Leadership and Innovation in Contemporary Media,,2,English,1,,null,143550,0,171630
+The Association to Advance Collegiate Schools of Business,7,Master's,8,8,2,Business,2,10,1215,Master of Business Administration,,2,English,1,,null,171630,0,171630
+International Assembly for Collegiate Business Education (IACBE),7,Master's,8,8,2,Business,2,10,1215,Master of Business Administration Finance,,2,English,1,,null,171630,0,171630
+,7,Master's,8,8,2,Business,2,10,1215,Master of Business Administration Management,,2,English,1,,null,171630,0,171630
+International Assembly for Collegiate Business Education (IACBE),7,Master's,8,8,2,Business,2,10,1215,Master of Business Administration Marketing,,2,English,1,,null,171630,0,171630
+,7,Master's,8,8,2,Business,2,10,1215,Master of Science in Innovation Management ,,2,,1,,null,143550,0,171630
+,7,Master's,8,8,3,Education,3,2,1215,Master of Education,,2,English,1,,null,157248,0,171630
+CAA,7,Master's,8,8,3,Education,3,2,1215,Master of Education - Special and Inclusive Education,,2,,2,,null,163566,0,171630
+,7,Master's,8,8,3,Education,3,2,1215,Master of Education Elementary Education,,2,English,1,,null,163566,0,171630
+,7,Master's,8,8,3,Education,3,2,1215,Master of Education Secondary Education,,2,English,1,,null,163566,0,171630
+,7,Master's,8,8,8,Information Technology,8,12,1215,Master of Science in Artificial Intelligence,,2,,2,,null,143550,0,171630
+"CAA,CNCP",2,Bachelor's,7,7,10,Media and Design,10,1,1216,Styliste Designer Mode,,3,English,1,,null,330000,330000,330000
+AACSB ,7,Master's,8,8,2,Business,2,10,506563,Executive MBA,,2,,1,,null,225000,225000,225000
+Triple Crown Accredited,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science Business Management with a Year in Industry,,4,,1,Bachelor of Science Business Management with a Year in Industry,null,539688,359100,539688
+Triple  Crown accredited,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science Business Management with Economics,,3,,2,,null,404766,359100,539688
+Triple Crown Accredited,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science Business Management with Finance,,3,,1,,null,404766,359100,539688
+,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science Business Management with Marketing and a Year in Industry,,3,,1,,null,404766,359100,539688
+,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science Business Management with Psychology,,3,,2,,null,447318,359100,539688
+Triple Crown Accredited,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science in Accounting and Finance,,3,English,1,,null,404766,359100,539688
+Triple Crown Accredited,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science in Business Management,,3,English,1,BSc Business Management ,null,404766,359100,539688
+Triple Crown Accredited,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science in Business Management and Marketing,,3,,1,,null,404766,359100,539688
+CAA,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science in Business Management with Industrial Placement,,3,,1,,null,404766,359100,539688
+Triple Crown Accredited,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science in Business Management with Marketing with Industrial Placement,,3,,1,,null,404766,359100,539688
+Triple Crown Accredited,2,Bachelor's,7,7,2,Business,2,10,151899,Bachelor of Science in Economics,,3,English,1,BSc Economics,null,386085,359100,539688
+Triple Crown Accredited,2,Bachelor's,7,7,2,Business,2,10,151899,"Bachelor of Science in Money, Banking and Finance",,3,English,1,,null,386085,359100,539688
+,2,Bachelor's,7,7,4,Engineering,4,8,151899,Bachelor of Engineering in Civil Engineering,,3,,2,,null,447318,359100,539688
+,2,Bachelor's,7,7,4,Engineering,4,8,151899,Bachelor of Engineering in Mechanical Engineering,,3,English,1,BEng Mechanical Engineering,null,432192,359100,539688
+,2,Bachelor's,7,7,4,Engineering,4,8,151899,Bachelors of Engineering Robotics and Artificial Engineering,,3,,1,,null,447318,359100,539688
+,2,Bachelor's,7,7,6,Health and Medicine,6,4,151899,Bachelor of Science Biomedical Sciences,,3,,2,,null,470154,359100,539688
+,2,Bachelor's,7,7,7,Humanities,7,5,151899,Bachelor of Commercial Law,,3,,1,,null,404766,359100,539688
+,2,Bachelor's,7,7,7,Humanities,7,5,151899,Bachelor of Science in Psychology,,3,English,1,,null,447318,359100,539688
+,2,Bachelor's,7,7,7,Humanities,7,5,151899,Bachelor of Science Psychology with Business Management,,3,,1,,null,411135,359100,539688
+,2,Bachelor's,7,7,7,Humanities,7,5,151899,Bachelors of Arts Digital Media and Communications,,3,,2,,null,359100,359100,539688
+,2,Bachelor's,7,7,8,Information Technology,8,12,151899,Bachelor of Science in Artificial Intelligence and Computer Science,,3,,1,,null,470154,359100,539688
+,2,Bachelor's,7,7,8,Information Technology,8,12,151899,Bachelor of Science in Computer Engineering,,3,,1,,null,432192,359100,539688
+,2,Bachelor's,7,7,8,Information Technology,8,12,151899,Bachelor of Science in Computer Science,,3,English,1,Bachelor of Science in Computer Science,null,454254,359100,539688
+,4,Doctorate,9,9,7,Humanities,7,5,151899,Doctor of Philosophy in Artificial Intelligence,,4,,2,,null,571520,571520,571520
+,5,Foundation,1,1,2,Business,2,10,151899,"Foundation Pathway in Social Sciences, Business and Law (MOE)",,1,English,1,"Foundation Pathway in Social Sciences, Business and Law",null,123506,109145,123506
+,5,Foundation,1,1,4,Engineering,4,8,151899,Foundation Pathway in Engineering and Physical Sciences (MOE),,1,English,1,,null,114602,109145,123506
+,5,Foundation,1,1,5,Foundation,5,11,151899,Psychology Foundation Year (MOE),,1,English,1,"Medical, Life and Geo Sciences Foundation Year",null,109145,109145,123506
+,7,Master's,8,8,1,Architecture and Construction,1,9,151899,Master of Science in Construction Management,,1,,1,,null,138456,39745,626872
+,7,Master's,8,8,1,Architecture and Construction,1,9,151899,Master of Science Urban Planning,,1,,1,,null,134467,39745,626872
+,7,Master's,8,8,2,Business,2,10,151899,Master of Science Financial Management,,1,,1,,null,168608,39745,626872
+,7,Master's,8,8,2,Business,2,10,151899,Master of Science in International Business,,1,English,1,Msc International Business,null,155477,39745,626872
+,7,Master's,8,8,2,Business,2,10,151899,Master of Science Marketing,,1,,2,,null,155477,39745,626872
+,7,Master's,8,8,2,Business,2,10,151899,Masters of Business Administration ,,2,,2,,null,155399,39745,626872
+,7,Master's,8,8,2,Business,2,10,151899,Masters of Science in Accounting and Finance,,1,,1,,null,155399,39745,626872
+,7,Master's,8,8,2,Business,2,10,151899,Masters of Science in Human Resource Management,,1,,1,,null,150225,39745,626872
+,7,Master's,8,8,2,Business,2,10,151899,Masters of Science in Supply Chain Management,,1,,1,,null,160730,39745,626872
+,7,Master's,8,8,3,Education,3,2,151899,Master of Arts Education (Inclusion and Special Educational Needs),,1,,1,,null,39745,39745,626872
+,7,Master's,8,8,3,Education,3,2,151899,Master of Arts Education (Leadership),,1,,2,,null,39745,39745,626872
+,7,Master's,8,8,3,Education,3,2,151899,Master of Arts Education (Learning and Teaching),,1,,1,,null,39745,39745,626872
+,7,Master's,8,8,3,Education,3,2,151899,Master of Science Physical Education and Wellbeing,,1,,2,,null,103425,39745,626872
+,7,Master's,8,8,4,Engineering,4,8,151899,Master of Engineering in Computer Science and Software Engineering,,4,,1,,null,605672,39745,626872
+,7,Master's,8,8,4,Engineering,4,8,151899,Master of Engineering Mechanical Engineering,,4,,2,,null,576256,39745,626872
+,7,Master's,8,8,4,Engineering,4,8,151899,Master of Science in Advanced Engineering Management,,1,,1,,null,150225,39745,626872
+,7,Master's,8,8,4,Engineering,4,8,151899,Master of Science in Railway Systems Engineering and Integration,,1,,1,,null,150225,39745,626872
+,7,Master's,8,8,4,Engineering,4,8,151899,Master of Science in Renewable Energy Engineering,,1,,1,,null,150225,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899, Master of Science in Advanced Practice Healthcare,,1,,1,,null,138456,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899,Master in Public Health,,1,,2,,null,150225,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899,Master of Science Bioinformatics,,1,,1,,null,150225,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899,Master of Science Biomedical Sciences,,4,,1,,null,626872,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899,Master of Science in Mental Health (Clinical),,2,,1,,null,300450,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899,Master of Science in Musculoskeletal Physiotherapy,,1,,1,,null,150225,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899,Master of Science Sport Coaching,,1,,2,,null,103425,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899,Masters of Science Global Health System Leadership,,1,,1,,null,134467,39745,626872
+,7,Master's,8,8,6,Health and Medicine,6,4,151899,MSc Health Economics and Health Policy,,1,,2,,null,129215,39745,626872
+,7,Master's,8,8,7,Humanities,7,5,151899,Master of Arts in Translation Studies,,1,English,1,,null,83280,39745,626872
+,7,Master's,8,8,7,Humanities,7,5,151899,Masters of Science Urban Analytics and Artificial Intelligence for Planners,,1,,1,,null,134467,39745,626872
+,7,Master's,8,8,7,Humanities,7,5,151899,MSc Sustainable Innovation and Entrepreneurship,,1,,2,,null,150255,39745,626872
+,7,Master's,8,8,8,Information Technology,8,12,151899,Master of Science Artificial Intelligence and Computer Science,,1,,1,,null,168608,39745,626872
+,7,Master's,8,8,8,Information Technology,8,12,151899,Master of Science Artificial Intelligence and Machine Learning,,1,,1,,null,168608,39745,626872
+,7,Master's,8,8,8,Information Technology,8,12,151899,Master of Science Health Data Science,,1,,2,,null,150225,39745,626872
+,7,Master's,8,8,8,Information Technology,8,12,151899,Master of Science in Computer Science,,1,English,1,Msc Computer Science,null,168608,39745,626872
+,7,Master's,8,8,8,Information Technology,8,12,151899,Master of Science in Cyber Security,,1,,1,,null,160730,39745,626872
+,7,Master's,8,8,8,Information Technology,8,12,151899,Master of Science in Data Science,,1,,1,,null,168608,39745,626872
+,7,Master's,8,8,8,Information Technology,8,12,151899,Masters of Science Financial Data Science,,1,,2,,null,168608,39745,626872
+,7,Master's,8,8,9,Law,9,7,151899,Master of Law General,,1,,1,,null,123961,39745,626872
+,7,Master's,8,8,9,Law,9,7,151899,Masters of Law (LLM) in International Commercial Law,,1,English,1,,null,123961,39745,626872
+,7,Master's,8,8,9,Law,9,7,151899,Masters of Laws (Energy and Environmental Law),,1,,1,,null,123961,39745,626872
+,7,Master's,8,8,9,Law,9,7,151899,Masters of Laws (International Dispute Resolution),,1,,2,,null,123961,39745,626872
+,7,Master's,8,8,10,Media and Design,10,1,151899,Master of Arts Digital Media and Communications ,,1,,1,,null,115652,39745,626872
+,7,Master's,8,8,11,Natural and Physical Sciences,11,6,151899,Master of Science Financial Mathematics,,1,,2,,null,168608,39745,626872
+,7,Master's,8,8,11,Natural and Physical Sciences,11,6,151899,Master of Science in Microbiology and Infection,,1,,1,,null,150225,39745,626872
+,7,Master's,8,8,11,Natural and Physical Sciences,11,6,151899,Master of Science Water Resources Management,,1,,2,,null,125869,39745,626872
+,7,Master's,8,8,13,Undeclared,13,13,151899,Masters of Science Sustainable Urban Design,,1,,1,,null,139173,39745,626872
+,8,Postgraduate Certificate,2,2,3,Education,3,2,151899,Postgraduate Certificate In  Secondary Education  iQTS Languages  ,,1,,1,,null,109893,39745,109893
+,8,Postgraduate Certificate,2,2,3,Education,3,2,151899,Postgraduate Certificate In  Secondary Education  iQTS Mathematics ,,1,,2,,null,109893,39745,109893
+,8,Postgraduate Certificate,2,2,3,Education,3,2,151899,Postgraduate Certificate in Education in Primary Education,,1,English,1,Postgraduate Certificate in Primary Education (Teaching Studies),null,75684,39745,109893
+,8,Postgraduate Certificate,2,2,3,Education,3,2,151899,Postgraduate Certificate in Education in Secondary Education English,,1,English,1,,null,56450,39745,109893
+,8,Postgraduate Certificate,2,2,3,Education,3,2,151899,Postgraduate Certificate in Education in Secondary Education Mathematics,,1,English,1,Postgraduate Certificate in Secondary Mathematics Education (Teaching Studies),null,56450,39745,109893
+,8,Postgraduate Certificate,2,2,3,Education,3,2,151899,Postgraduate Certificate in Education in Secondary Education Sciences,,1,English,1,Postgraduate Certificate in Secondary Science Education (Teaching Studies),null,56450,39745,109893
+,8,Postgraduate Certificate,2,2,3,Education,3,2,151899,Postgraduate Certificate in Education International,,1,,2,,null,75684,39745,109893
+,8,Postgraduate Certificate,2,2,3,Education,3,2,151899,Postgraduate Certificate in Inclusion and Special Education Needs,,1,English,1,,null,39745,39745,109893
+,8,Postgraduate Certificate,2,2,7,Humanities,7,5,151899,Postgraduate Certificate in Education in Secondary Education Modern Languages: Arabic,,1,,1,Postgraduate Certificate in secondary Education Modern Languages,null,56450,39745,109893
+,9,Postgraduate Diploma,3,3,3,Education,3,2,151899,Postgraduate Certificate In  Secondary Education  iQTS Science ,,1,,1,,null,109893,109893,109893
+,9,Postgraduate Diploma,3,3,3,Education,3,2,151899,Postgraduate Certificate In Secondary Education iQTS Humanities,,1,,2,,null,109893,109893,109893
+,2,Bachelor's,7,7,1,Architecture and Construction,1,9,737,BACHELOR OF ARCHITECTURE (MOE),,5,,1,,null,356400,70000,356400
+,2,Bachelor's,7,7,2,Business,2,10,737,Bachelor of Arts in Economics (MOE),,4,,1,,null,252000,70000,356400
+"SAS, CIMA, CMA",2,Bachelor's,7,7,2,Business,2,10,737,BACHELOR OF BUSINESS ADMINISTRATION (MOE),,4,,2,,null,258300,70000,356400
+"SAS,ACCA, CIMA, CMA",2,Bachelor's,7,7,2,Business,2,10,737,BACHELOR OF COMMERCE IN ACCOUNTING (MOE),,4,,1,,null,258300,70000,356400
+"CIMA, ACCA, CMA",2,Bachelor's,7,7,2,Business,2,10,737,Bachelor of Finance (MOE),,4,,2,,null,258300,70000,356400
+IET UK,2,Bachelor's,7,7,4,Engineering,4,8,737,BACHELOR OF SCIENCE IN AEROSPACE ENGINEERING (MOE),,4,,1,,null,292600,70000,356400
+,2,Bachelor's,7,7,4,Engineering,4,8,737,BACHELOR OF SCIENCE IN CIVIL ENGINEERING (MOE),,4,,2,,null,297000,70000,356400
+,2,Bachelor's,7,7,4,Engineering,4,8,737,BACHELOR OF SCIENCE IN ELECTRICAL ENGINEERING program with a Concentration in SOLAR ENERGY (MOE),,4,,1,,null,305800,70000,356400
+,2,Bachelor's,7,7,4,Engineering,4,8,737,BACHELOR OF SCIENCE IN MECHANICAL ENGINEERING program with a Concentration in RENEWABLE ENERGY (MOE),,4,,2,,null,308000,70000,356400
+,2,Bachelor's,7,7,7,Humanities,7,5,737,Bachelor of Science in Psychology (MOE),,4,,1,,null,252000,70000,356400
+IET UK,2,Bachelor's,7,7,8,Information Technology,8,12,737,BACHELOR OF SCIENCE IN COMPUTER SCIENCE program with Concentrations in (i) CYBERSECURITY and (ii) ARTIFICIAL INTELLIGENCE (MOE),,4,,1,,null,275000,70000,356400
+,2,Bachelor's,7,7,8,Information Technology,8,12,737,BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY (MOE),,4,,2,,null,270600,70000,356400
+Bar Council of India,2,Bachelor's,7,7,9,Law,9,7,737,Bachelor of Arts Bachelor of Law (Honours),,5,English,1,BA LLB (Hons),null,175000,70000,356400
+Bar Council of India,2,Bachelor's,7,7,9,Law,9,7,737,Bachelor of Business Administration Bachelor of Law (Honours),,5,English,1,BA LLB (Hons),null,175000,70000,356400
+,2,Bachelor's,7,7,10,Media and Design,10,1,737,Bachelor of Fashion Design (MOE),,4,,2,,null,252000,70000,356400
+,2,Bachelor's,7,7,10,Media and Design,10,1,737,Bachelor of Fine Arts in Animation and Film Production (MOE),,4,,1,,null,252000,70000,356400
+,2,Bachelor's,7,7,10,Media and Design,10,1,737,Bachelor of Fine Arts in Digital Media and Communications (MOE),,4,,2,,null,252000,70000,356400
+NAAC,2,Bachelor's,7,7,10,Media and Design,10,1,737,Bachelor of Interior Design,,4,English,1,,null,160000,70000,356400
+,2,Bachelor's,7,7,10,Media and Design,10,1,737,BACHELOR OF INTERIOR DESIGN (MOE),,4,,1,,null,266200,70000,356400
+,2,Bachelor's,7,7,11,Natural and Physical Sciences,11,6,737,BACHELOR OF SCIENCE IN BIOTECHNOLOGY (MOE),,4,,1,,null,279400,70000,356400
+,2,Bachelor's,7,7,13,Undeclared,13,13,737,Bachelor of Science in Forensic Sciences (MOE),,4,,1,,null,264000,70000,356400
+,5,Foundation,1,1,5,Foundation,5,11,737,Amity University Foundation Program,,1,English,2,,null,30000,30000,30000
+CILT,7,Master's,8,8,2,Business,2,10,737,Executive Master of Business Administration (MOE),,2,,2,,null,77000,77000,126000
+"SAS, CILT, CMA, CIMA",7,Master's,8,8,2,Business,2,10,737,MASTER OF BUSINESS ADMINISTRATION (MOE),,2,,1,,null,99000,77000,126000
+,7,Master's,8,8,3,Education,3,2,737,Master of Education (MOE),,2,,1,,null,108000,77000,126000
+,7,Master's,8,8,7,Humanities,7,5,737,Master of Science in Psychology (MOE),,2,,2,,null,126000,77000,126000
+,7,Master's,8,8,9,Law,9,7,737,Master of Law (MOE),,2,,1,,null,112200,77000,126000
+,7,Master's,8,8,13,Undeclared,13,13,737,Master of Science in Forensic Sciences (MOE),,2,,1,,null,112500,77000,126000
+,9,Postgraduate Diploma,3,3,2,Business,2,10,737,Post Graduate Diploma in Digital Marketing Strategies (MOE),,1,,2,,null,13920,13920,17000
+CAA,7,Master's,8,8,2,Business,2,10,505581,Executive Master of Business Administration,,2,,2,,null,0,0,380000
+,7,Master's,8,8,2,Business,2,10,505581,Master of Business Administration,,2,,1,,null,380000,0,380000
+Middle States Commission on Higher Education,7,Master's,8,8,2,Business,2,10,504174,Executive Master of Business Administration,,2,,1,Executive Master of Business Administration,null,591584,300353,591584
+AACSB,7,Master's,8,8,2,Business,2,10,504174,Master of Arts in International Business and Policy,,1,,1,Master of Arts in International Business and Policy,null,300353,300353,591584
+,2,Bachelor's,7,7,2,Business,2,10,764,Bachelor of Business (Accounting),,3,,1,Bachelor of Business (Accounting) ,null,174600,58200,174600
+,2,Bachelor's,7,7,2,Business,2,10,764,Bachelor of Business (Banking) ,,3,,1,Bachelor of Business (Banking) ,null,174600,58200,174600
+,2,Bachelor's,7,7,2,Business,2,10,764,Bachelor of Business (Human Resource Management),,3,,1,Bachelor of Business (Human Resource Management),null,174600,58200,174600
+,2,Bachelor's,7,7,2,Business,2,10,764,Bachelor of Business in Finance,,3,English,1,,null,174600,58200,174600
+,2,Bachelor's,7,7,2,Business,2,10,764,Bachelor of Business in Management,,3,English,1,,null,174600,58200,174600
+,2,Bachelor's,7,7,2,Business,2,10,764,Bachelor of Business in Marketing,,3,English,1,,null,174600,58200,174600
+,2,Bachelor's,7,7,7,Humanities,7,5,764,Bachelor of Arts Psychology (Criminology),,3,,1,Bachelor of Arts Psychology (Criminology),null,174600,58200,174600
+,2,Bachelor's,7,7,7,Humanities,7,5,764,Bachelor of Psychological Sciences,,3,English,1,Bachelor of Arts in Psychology,null,174600,58200,174600
+,2,Bachelor's,7,7,7,Humanities,7,5,764,Bachelor of Psychology Honours,,1,,1,Bachelor of Psychology Honours,null,58200,58200,174600
+,2,Bachelor's,7,7,8,Information Technology,8,12,764,Bachelor of Information Technology in Artificial Intelligence and Autonomous Systems,,3,,1,Bachelor of Information Technology in Artificial Intelligence and Autonomous Systems,null,174600,58200,174600
+,2,Bachelor's,7,7,8,Information Technology,8,12,764,Bachelor of Information Technology in Business Information Systems,,3,English,1,,null,174600,58200,174600
+,2,Bachelor's,7,7,8,Information Technology,8,12,764,Bachelor of Information Technology in Computer Science,,3,,1,,null,174600,58200,174600
+,2,Bachelor's,7,7,8,Information Technology,8,12,764,Bachelor of Information Technology in Cyber Security and Forensics,,3,English,1,Bachelor of Science in Cyber Security and Forensics,null,174600,58200,174600
+,2,Bachelor's,7,7,10,Media and Design,10,1,764,Bachelor of Communication in Strategic Communication,,3,,1,Bachelor of Communication in Strategic Communication,null,174600,58200,174600
+,3,Diploma,5,5,2,Business,2,10,764,Diploma of Business,,1,,1,Diploma of Business,null,58200,58200,58200
+,3,Diploma,5,5,2,Business,2,10,764,Diploma of Communication,,1,,1,Diploma of Communication,null,58200,58200,58200
+,3,Diploma,5,5,7,Humanities,7,5,764,Diploma of Psychological Studies,,1,,1,Diploma of Psychological Studies,null,58200,58200,58200
+,3,Diploma,5,5,8,Information Technology,8,12,764,Diploma of Information Technology,,1,,1,Diploma of Information Technology,null,58200,58200,58200
+,5,Foundation,1,1,5,Foundation,5,11,764,Foundation,,1,English,1,,null,45500,45500,45500
+,15,Graduate Certificate,15,15,2,Business,2,10,764,Graduate Certificate in Business Administration,,1,,1,GRADUATE CERTIFICATE IN BUSINESS ADMINISTRATION,null,25000,25000,29400
+,15,Graduate Certificate,15,15,3,Education,3,2,764,Graduate Certificate in Education (Instructional Leadership),,1,,1,"b.	Graduate Certificate in Education (Instructional Leadership)",null,25000,25000,29400
+,15,Graduate Certificate,15,15,3,Education,3,2,764,Graduate Certificate in Education (International Eductaion) ,,1,,1,Graduate Certificate in Education (International Education),null,25000,25000,29400
+,7,Master's,8,8,2,Business,2,10,764,Master of Business Administration,,2,English,1,,null,89000,75000,162000
+,7,Master's,8,8,3,Education,3,2,764,Master of Education,,2,English,1,,null,75000,75000,162000
